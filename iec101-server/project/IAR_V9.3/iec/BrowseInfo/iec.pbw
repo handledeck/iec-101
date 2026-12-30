@@ -70456,7 +70456,7 @@
     "display": "g_epoch_ms",
     "location": {
       "column": "26",
-      "line": "6",
+      "line": "13",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "g_epoch_ms",
@@ -70470,7 +70470,7 @@
     "display": "g_time_synced",
     "location": {
       "column": "26",
-      "line": "8",
+      "line": "18",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "g_time_synced",
@@ -70484,7 +70484,7 @@
     "display": "void iec101_tick_1ms(void)",
     "location": {
       "column": "6",
-      "line": "11",
+      "line": "22",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "iec101_tick_1ms",
@@ -70498,7 +70498,7 @@
     "display": "uint8_t iec101_is_time_synced(void)",
     "location": {
       "column": "9",
-      "line": "16",
+      "line": "28",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "iec101_is_time_synced",
@@ -70512,7 +70512,7 @@
     "display": "uint64_t iec101_get_time_ms(void)",
     "location": {
       "column": "10",
-      "line": "21",
+      "line": "35",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "iec101_get_time_ms",
@@ -70520,13 +70520,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@918@F@iec101_get_time_ms@t",
+    "ID": "c:iec101.c@2052@F@iec101_get_time_ms@t",
     "What": "Variable",
     "defdec": "Def",
     "display": "t",
     "location": {
       "column": "12",
-      "line": "23",
+      "line": "37",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "t",
@@ -70540,7 +70540,7 @@
     "display": "void set_time_ms(uint64_t)",
     "location": {
       "column": "13",
-      "line": "29",
+      "line": "44",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "set_time_ms",
@@ -70554,7 +70554,7 @@
     "display": "uint64_t parse_cp56time2a(const uint8_t *)",
     "location": {
       "column": "17",
-      "line": "37",
+      "line": "67",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "parse_cp56time2a",
@@ -70562,13 +70562,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@1554@F@parse_cp56time2a@ms_total",
+    "ID": "c:iec101.c@3731@F@parse_cp56time2a@ms_total",
     "What": "Variable",
     "defdec": "Def",
     "display": "ms_total",
     "location": {
       "column": "12",
-      "line": "39",
+      "line": "69",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "ms_total",
@@ -70576,13 +70576,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@1619@F@parse_cp56time2a@t",
+    "ID": "c:iec101.c@3796@F@parse_cp56time2a@t",
     "What": "Variable",
     "defdec": "Def",
     "display": "t",
     "location": {
       "column": "13",
-      "line": "41",
+      "line": "71",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "t",
@@ -70590,13 +70590,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@2263@F@parse_cp56time2a@sec",
+    "ID": "c:iec101.c@4440@F@parse_cp56time2a@sec",
     "What": "Variable",
     "defdec": "Def",
     "display": "sec",
     "location": {
       "column": "10",
-      "line": "51",
+      "line": "81",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "sec",
@@ -70610,7 +70610,7 @@
     "display": "",
     "location": {
       "column": "9",
-      "line": "57",
+      "line": "92",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "members": [
@@ -70621,12 +70621,12 @@
         "display": "kind",
         "location": {
           "column": "12",
-          "line": "58",
+          "line": "93",
           "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
         },
         "name": "kind",
         "origin": "project_file",
-        "scope": "_anonymous_iec101_c_57_9"
+        "scope": "_anonymous_iec101_c_92_9"
       },
       {
         "ID": "c:@SA@EventRecord@FI@ioa",
@@ -70635,12 +70635,12 @@
         "display": "ioa",
         "location": {
           "column": "12",
-          "line": "59",
+          "line": "94",
           "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
         },
         "name": "ioa",
         "origin": "project_file",
-        "scope": "_anonymous_iec101_c_57_9"
+        "scope": "_anonymous_iec101_c_92_9"
       },
       {
         "ID": "c:@SA@EventRecord@FI@value",
@@ -70649,12 +70649,12 @@
         "display": "value",
         "location": {
           "column": "12",
-          "line": "60",
+          "line": "95",
           "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
         },
         "name": "value",
         "origin": "project_file",
-        "scope": "_anonymous_iec101_c_57_9"
+        "scope": "_anonymous_iec101_c_92_9"
       },
       {
         "ID": "c:@SA@EventRecord@FI@fvalue",
@@ -70663,12 +70663,12 @@
         "display": "fvalue",
         "location": {
           "column": "12",
-          "line": "61",
+          "line": "96",
           "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
         },
         "name": "fvalue",
         "origin": "project_file",
-        "scope": "_anonymous_iec101_c_57_9"
+        "scope": "_anonymous_iec101_c_92_9"
       },
       {
         "ID": "c:@SA@EventRecord@FI@ts",
@@ -70677,12 +70677,12 @@
         "display": "ts",
         "location": {
           "column": "12",
-          "line": "62",
+          "line": "97",
           "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
         },
         "name": "ts",
         "origin": "project_file",
-        "scope": "_anonymous_iec101_c_57_9"
+        "scope": "_anonymous_iec101_c_92_9"
       },
       {
         "ID": "c:@SA@EventRecord@FI@msec",
@@ -70691,12 +70691,12 @@
         "display": "msec",
         "location": {
           "column": "12",
-          "line": "63",
+          "line": "98",
           "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
         },
         "name": "msec",
         "origin": "project_file",
-        "scope": "_anonymous_iec101_c_57_9"
+        "scope": "_anonymous_iec101_c_92_9"
       }
     ],
     "name": "",
@@ -70710,7 +70710,7 @@
     "display": "struct EventRecord",
     "location": {
       "column": "3",
-      "line": "64",
+      "line": "99",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "EventRecord",
@@ -70724,7 +70724,7 @@
     "display": "evt_queue",
     "location": {
       "column": "20",
-      "line": "66",
+      "line": "101",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "evt_queue",
@@ -70738,7 +70738,7 @@
     "display": "evt_head",
     "location": {
       "column": "17",
-      "line": "67",
+      "line": "102",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "evt_head",
@@ -70751,8 +70751,8 @@
     "defdec": "Def",
     "display": "evt_tail",
     "location": {
-      "column": "31",
-      "line": "67",
+      "column": "17",
+      "line": "103",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "evt_tail",
@@ -70765,8 +70765,8 @@
     "defdec": "Def",
     "display": "evt_count",
     "location": {
-      "column": "45",
-      "line": "67",
+      "column": "17",
+      "line": "104",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "evt_count",
@@ -70780,7 +70780,7 @@
     "display": "di_state",
     "location": {
       "column": "16",
-      "line": "71",
+      "line": "112",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "di_state",
@@ -70794,7 +70794,7 @@
     "display": "ai_state",
     "location": {
       "column": "16",
-      "line": "72",
+      "line": "113",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "ai_state",
@@ -70802,13 +70802,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@2978@macro@IEC101_AI_IOA_START",
+    "ID": "c:iec101.c@6407@macro@IEC101_AI_IOA_START",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "IEC101_AI_IOA_START",
     "location": {
       "column": "9",
-      "line": "74",
+      "line": "115",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "IEC101_AI_IOA_START",
@@ -70822,7 +70822,7 @@
     "display": "gi_step",
     "location": {
       "column": "16",
-      "line": "82",
+      "line": "125",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "gi_step",
@@ -70836,7 +70836,7 @@
     "display": "g_seconds",
     "location": {
       "column": "19",
-      "line": "85",
+      "line": "129",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "g_seconds",
@@ -70850,7 +70850,7 @@
     "display": "rng_state",
     "location": {
       "column": "17",
-      "line": "88",
+      "line": "133",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "rng_state",
@@ -70864,7 +70864,7 @@
     "display": "uint32_t my_rand(void)",
     "location": {
       "column": "17",
-      "line": "89",
+      "line": "134",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "my_rand",
@@ -70878,7 +70878,7 @@
     "display": "uint8_t has_class1_data(void)",
     "location": {
       "column": "16",
-      "line": "95",
+      "line": "143",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "has_class1_data",
@@ -70892,7 +70892,7 @@
     "display": "void put_cot(uint8_t *, int *, uint8_t)",
     "location": {
       "column": "13",
-      "line": "100",
+      "line": "153",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "put_cot",
@@ -70906,7 +70906,7 @@
     "display": "void put_ca(uint8_t *, int *)",
     "location": {
       "column": "13",
-      "line": "104",
+      "line": "157",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "put_ca",
@@ -70920,7 +70920,7 @@
     "display": "void put_ioa(uint8_t *, int *, uint32_t)",
     "location": {
       "column": "13",
-      "line": "108",
+      "line": "161",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "put_ioa",
@@ -70934,7 +70934,7 @@
     "display": "int wrap_ft12(uint8_t *, const uint8_t *, int, uint8_t)",
     "location": {
       "column": "12",
-      "line": "114",
+      "line": "174",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "wrap_ft12",
@@ -70942,13 +70942,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@4481@F@wrap_ft12@f",
+    "ID": "c:iec101.c@9671@F@wrap_ft12@f",
     "What": "Variable",
     "defdec": "Def",
     "display": "f",
     "location": {
       "column": "7",
-      "line": "115",
+      "line": "175",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "f",
@@ -70956,13 +70956,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@4495@F@wrap_ft12@L",
+    "ID": "c:iec101.c@9685@F@wrap_ft12@L",
     "What": "Variable",
     "defdec": "Def",
     "display": "L",
     "location": {
       "column": "7",
-      "line": "116",
+      "line": "176",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "L",
@@ -70970,13 +70970,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@4540@F@wrap_ft12@ctrl",
+    "ID": "c:iec101.c@9730@F@wrap_ft12@ctrl",
     "What": "Variable",
     "defdec": "Def",
     "display": "ctrl",
     "location": {
       "column": "11",
-      "line": "117",
+      "line": "177",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "ctrl",
@@ -70984,13 +70984,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@4943@F@wrap_ft12@cs",
+    "ID": "c:iec101.c@10129@F@wrap_ft12@cs",
     "What": "Variable",
     "defdec": "Def",
     "display": "cs",
     "location": {
       "column": "11",
-      "line": "128",
+      "line": "188",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "cs",
@@ -70998,13 +70998,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@4967@F@wrap_ft12@k",
+    "ID": "c:iec101.c@10153@F@wrap_ft12@k",
     "What": "Variable",
     "defdec": "Def",
     "display": "k",
     "location": {
       "column": "12",
-      "line": "129",
+      "line": "189",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "k",
@@ -71018,7 +71018,7 @@
     "display": "int build_fixed_resp(uint8_t *, uint8_t)",
     "location": {
       "column": "12",
-      "line": "135",
+      "line": "201",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "build_fixed_resp",
@@ -71026,13 +71026,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@5126@F@build_fixed_resp@i",
+    "ID": "c:iec101.c@10646@F@build_fixed_resp@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "7",
-      "line": "136",
+      "line": "202",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71040,13 +71040,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@5140@F@build_fixed_resp@ctrl",
+    "ID": "c:iec101.c@10660@F@build_fixed_resp@ctrl",
     "What": "Variable",
     "defdec": "Def",
     "display": "ctrl",
     "location": {
       "column": "11",
-      "line": "137",
+      "line": "203",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "ctrl",
@@ -71054,13 +71054,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@5412@F@build_fixed_resp@cs",
+    "ID": "c:iec101.c@10928@F@build_fixed_resp@cs",
     "What": "Variable",
     "defdec": "Def",
     "display": "cs",
     "location": {
       "column": "11",
-      "line": "144",
+      "line": "210",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "cs",
@@ -71068,13 +71068,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@5436@F@build_fixed_resp@k",
+    "ID": "c:iec101.c@10952@F@build_fixed_resp@k",
     "What": "Variable",
     "defdec": "Def",
     "display": "k",
     "location": {
       "column": "12",
-      "line": "145",
+      "line": "211",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "k",
@@ -71088,7 +71088,7 @@
     "display": "void push_event_ai(uint16_t, float)",
     "location": {
       "column": "13",
-      "line": "151",
+      "line": "219",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "push_event_ai",
@@ -71096,13 +71096,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@5705@F@push_event_ai@e",
+    "ID": "c:iec101.c@11398@F@push_event_ai@e",
     "What": "Variable",
     "defdec": "Def",
     "display": "e",
     "location": {
       "column": "16",
-      "line": "156",
+      "line": "224",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "e",
@@ -71116,7 +71116,7 @@
     "display": "void put_float(uint8_t *, int *, float)",
     "location": {
       "column": "13",
-      "line": "167",
+      "line": "237",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "put_float",
@@ -71124,13 +71124,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@5998@F@put_float@raw",
+    "ID": "c:iec101.c@11851@F@put_float@raw",
     "What": "Variable",
     "defdec": "Def",
     "display": "raw",
     "location": {
       "column": "12",
-      "line": "168",
+      "line": "238",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "raw",
@@ -71144,7 +71144,7 @@
     "display": "void push_event_di(uint16_t, uint8_t)",
     "location": {
       "column": "13",
-      "line": "178",
+      "line": "248",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "push_event_di",
@@ -71152,13 +71152,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@6450@F@push_event_di@e",
+    "ID": "c:iec101.c@12366@F@push_event_di@e",
     "What": "Variable",
     "defdec": "Def",
     "display": "e",
     "location": {
       "column": "16",
-      "line": "183",
+      "line": "253",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "e",
@@ -71172,7 +71172,7 @@
     "display": "void send_reset_confirm(void)",
     "location": {
       "column": "13",
-      "line": "195",
+      "line": "270",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "send_reset_confirm",
@@ -71180,13 +71180,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@6791@F@send_reset_confirm@resp",
+    "ID": "c:iec101.c@13008@F@send_reset_confirm@resp",
     "What": "Variable",
     "defdec": "Def",
     "display": "resp",
     "location": {
       "column": "18",
-      "line": "196",
+      "line": "271",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "resp",
@@ -71194,13 +71194,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@6834@F@send_reset_confirm@rl",
+    "ID": "c:iec101.c@13051@F@send_reset_confirm@rl",
     "What": "Variable",
     "defdec": "Def",
     "display": "rl",
     "location": {
       "column": "7",
-      "line": "198",
+      "line": "273",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "rl",
@@ -71214,7 +71214,7 @@
     "display": "void send_status_link(void)",
     "location": {
       "column": "13",
-      "line": "202",
+      "line": "278",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "send_status_link",
@@ -71222,13 +71222,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@6959@F@send_status_link@resp",
+    "ID": "c:iec101.c@13261@F@send_status_link@resp",
     "What": "Variable",
     "defdec": "Def",
     "display": "resp",
     "location": {
       "column": "18",
-      "line": "203",
+      "line": "279",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "resp",
@@ -71236,13 +71236,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@6986@F@send_status_link@rl",
+    "ID": "c:iec101.c@13288@F@send_status_link@rl",
     "What": "Variable",
     "defdec": "Def",
     "display": "rl",
     "location": {
       "column": "7",
-      "line": "204",
+      "line": "280",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "rl",
@@ -71256,7 +71256,7 @@
     "display": "void send_ack_e5(void)",
     "location": {
       "column": "13",
-      "line": "208",
+      "line": "286",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "send_ack_e5",
@@ -71264,13 +71264,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@7117@F@send_ack_e5@ack",
+    "ID": "c:iec101.c@13625@F@send_ack_e5@ack",
     "What": "Variable",
     "defdec": "Def",
     "display": "ack",
     "location": {
       "column": "18",
-      "line": "209",
+      "line": "287",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "ack",
@@ -71284,7 +71284,7 @@
     "display": "void send_no_data(void)",
     "location": {
       "column": "13",
-      "line": "213",
+      "line": "292",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "send_no_data",
@@ -71292,13 +71292,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@7215@F@send_no_data@resp",
+    "ID": "c:iec101.c@13815@F@send_no_data@resp",
     "What": "Variable",
     "defdec": "Def",
     "display": "resp",
     "location": {
       "column": "18",
-      "line": "214",
+      "line": "293",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "resp",
@@ -71306,13 +71306,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@7242@F@send_no_data@rl",
+    "ID": "c:iec101.c@13842@F@send_no_data@rl",
     "What": "Variable",
     "defdec": "Def",
     "display": "rl",
     "location": {
       "column": "7",
-      "line": "215",
+      "line": "294",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "rl",
@@ -71326,7 +71326,7 @@
     "display": "void respond_class1(void)",
     "location": {
       "column": "13",
-      "line": "220",
+      "line": "313",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "respond_class1",
@@ -71334,13 +71334,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@7520@F@respond_class1@frame",
+    "ID": "c:iec101.c@15120@F@respond_class1@frame",
     "What": "Variable",
     "defdec": "Def",
     "display": "frame",
     "location": {
       "column": "18",
-      "line": "221",
+      "line": "314",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "frame",
@@ -71348,13 +71348,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@7550@F@respond_class1@asdu",
+    "ID": "c:iec101.c@15150@F@respond_class1@asdu",
     "What": "Variable",
     "defdec": "Def",
     "display": "asdu",
     "location": {
       "column": "11",
-      "line": "222",
+      "line": "315",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "asdu",
@@ -71362,13 +71362,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@7572@F@respond_class1@a",
+    "ID": "c:iec101.c@15172@F@respond_class1@a",
     "What": "Variable",
     "defdec": "Def",
     "display": "a",
     "location": {
       "column": "7",
-      "line": "223",
+      "line": "316",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "a",
@@ -71376,13 +71376,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@7572@F@respond_class1@len",
+    "ID": "c:iec101.c@15172@F@respond_class1@len",
     "What": "Variable",
     "defdec": "Dec",
     "display": "len",
     "location": {
       "column": "14",
-      "line": "223",
+      "line": "316",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "len",
@@ -71390,13 +71390,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@8206@F@respond_class1@i",
+    "ID": "c:iec101.c@16128@F@respond_class1@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "246",
+      "line": "339",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71404,13 +71404,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@8732@F@respond_class1@i",
+    "ID": "c:iec101.c@16794@F@respond_class1@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "262",
+      "line": "355",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71418,13 +71418,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@9549@F@respond_class1@target_kind",
+    "ID": "c:iec101.c@17776@F@respond_class1@target_kind",
     "What": "Variable",
     "defdec": "Def",
     "display": "target_kind",
     "location": {
       "column": "11",
-      "line": "292",
+      "line": "385",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "target_kind",
@@ -71432,13 +71432,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@9600@F@respond_class1@batch",
+    "ID": "c:iec101.c@17827@F@respond_class1@batch",
     "What": "Variable",
     "defdec": "Def",
     "display": "batch",
     "location": {
       "column": "15",
-      "line": "293",
+      "line": "386",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "batch",
@@ -71446,13 +71446,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@9626@F@respond_class1@cnt",
+    "ID": "c:iec101.c@17853@F@respond_class1@cnt",
     "What": "Variable",
     "defdec": "Def",
     "display": "cnt",
     "location": {
       "column": "7",
-      "line": "294",
+      "line": "387",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "cnt",
@@ -71460,13 +71460,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@10154@F@respond_class1@i",
+    "ID": "c:iec101.c@18613@F@respond_class1@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "307",
+      "line": "402",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71474,13 +71474,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@10454@F@respond_class1@i",
+    "ID": "c:iec101.c@18921@F@respond_class1@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "316",
+      "line": "411",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71494,7 +71494,7 @@
     "display": "void respond_unknown_type(uint8_t *, uint16_t)",
     "location": {
       "column": "13",
-      "line": "328",
+      "line": "425",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "respond_unknown_type",
@@ -71502,13 +71502,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@10830@F@respond_unknown_type@asdu_pos",
+    "ID": "c:iec101.c@19545@F@respond_unknown_type@asdu_pos",
     "What": "Variable",
     "defdec": "Def",
     "display": "asdu_pos",
     "location": {
       "column": "7",
-      "line": "329",
+      "line": "426",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "asdu_pos",
@@ -71516,13 +71516,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@10911@F@respond_unknown_type@type",
+    "ID": "c:iec101.c@19624@F@respond_unknown_type@type",
     "What": "Variable",
     "defdec": "Def",
     "display": "type",
     "location": {
       "column": "11",
-      "line": "332",
+      "line": "429",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "type",
@@ -71530,13 +71530,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@10944@F@respond_unknown_type@ioa_pos",
+    "ID": "c:iec101.c@19657@F@respond_unknown_type@ioa_pos",
     "What": "Variable",
     "defdec": "Def",
     "display": "ioa_pos",
     "location": {
       "column": "7",
-      "line": "333",
+      "line": "430",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "ioa_pos",
@@ -71544,13 +71544,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@11014@F@respond_unknown_type@ioa",
+    "ID": "c:iec101.c@19725@F@respond_unknown_type@ioa",
     "What": "Variable",
     "defdec": "Def",
     "display": "ioa",
     "location": {
       "column": "12",
-      "line": "335",
+      "line": "432",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "ioa",
@@ -71558,13 +71558,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@11274@F@respond_unknown_type@frame",
+    "ID": "c:iec101.c@19983@F@respond_unknown_type@frame",
     "What": "Variable",
     "defdec": "Def",
     "display": "frame",
     "location": {
       "column": "18",
-      "line": "340",
+      "line": "437",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "frame",
@@ -71572,13 +71572,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@11303@F@respond_unknown_type@asdu",
+    "ID": "c:iec101.c@20012@F@respond_unknown_type@asdu",
     "What": "Variable",
     "defdec": "Def",
     "display": "asdu",
     "location": {
       "column": "11",
-      "line": "341",
+      "line": "438",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "asdu",
@@ -71586,13 +71586,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@11324@F@respond_unknown_type@a",
+    "ID": "c:iec101.c@20033@F@respond_unknown_type@a",
     "What": "Variable",
     "defdec": "Def",
     "display": "a",
     "location": {
       "column": "7",
-      "line": "342",
+      "line": "439",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "a",
@@ -71600,13 +71600,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@11481@F@respond_unknown_type@flen",
+    "ID": "c:iec101.c@20190@F@respond_unknown_type@flen",
     "What": "Variable",
     "defdec": "Def",
     "display": "flen",
     "location": {
       "column": "7",
-      "line": "349",
+      "line": "446",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "flen",
@@ -71620,7 +71620,7 @@
     "display": "void iec101_parse_frame(uint8_t *, uint16_t)",
     "location": {
       "column": "6",
-      "line": "354",
+      "line": "457",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "iec101_parse_frame",
@@ -71628,13 +71628,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@11834@F@iec101_parse_frame@fc",
+    "ID": "c:iec101.c@20989@F@iec101_parse_frame@fc",
     "What": "Variable",
     "defdec": "Def",
     "display": "fc",
     "location": {
       "column": "13",
-      "line": "361",
+      "line": "464",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "fc",
@@ -71642,13 +71642,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@12727@F@iec101_parse_frame@asdu_pos",
+    "ID": "c:iec101.c@21909@F@iec101_parse_frame@asdu_pos",
     "What": "Variable",
     "defdec": "Def",
     "display": "asdu_pos",
     "location": {
       "column": "7",
-      "line": "385",
+      "line": "488",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "asdu_pos",
@@ -71656,13 +71656,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@12808@F@iec101_parse_frame@type",
+    "ID": "c:iec101.c@21988@F@iec101_parse_frame@type",
     "What": "Variable",
     "defdec": "Def",
     "display": "type",
     "location": {
       "column": "11",
-      "line": "388",
+      "line": "491",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "type",
@@ -71670,13 +71670,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@13490@F@iec101_parse_frame@cp56_pos",
+    "ID": "c:iec101.c@22707@F@iec101_parse_frame@cp56_pos",
     "What": "Variable",
     "defdec": "Def",
     "display": "cp56_pos",
     "location": {
       "column": "11",
-      "line": "401",
+      "line": "505",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "cp56_pos",
@@ -71684,13 +71684,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@13879@F@iec101_parse_frame@synced_ms",
+    "ID": "c:iec101.c@23096@F@iec101_parse_frame@synced_ms",
     "What": "Variable",
     "defdec": "Def",
     "display": "synced_ms",
     "location": {
       "column": "18",
-      "line": "408",
+      "line": "512",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "synced_ms",
@@ -71698,13 +71698,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@14097@F@iec101_parse_frame@frame",
+    "ID": "c:iec101.c@23314@F@iec101_parse_frame@frame",
     "What": "Variable",
     "defdec": "Def",
     "display": "frame",
     "location": {
       "column": "24",
-      "line": "412",
+      "line": "516",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "frame",
@@ -71712,13 +71712,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@14132@F@iec101_parse_frame@asdu",
+    "ID": "c:iec101.c@23349@F@iec101_parse_frame@asdu",
     "What": "Variable",
     "defdec": "Def",
     "display": "asdu",
     "location": {
       "column": "17",
-      "line": "413",
+      "line": "517",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "asdu",
@@ -71726,13 +71726,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@14159@F@iec101_parse_frame@a",
+    "ID": "c:iec101.c@23376@F@iec101_parse_frame@a",
     "What": "Variable",
     "defdec": "Def",
     "display": "a",
     "location": {
       "column": "13",
-      "line": "414",
+      "line": "518",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "a",
@@ -71740,13 +71740,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@14649@F@iec101_parse_frame@flen",
+    "ID": "c:iec101.c@23984@F@iec101_parse_frame@flen",
     "What": "Variable",
     "defdec": "Def",
     "display": "flen",
     "location": {
       "column": "13",
-      "line": "425",
+      "line": "531",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "flen",
@@ -71760,7 +71760,7 @@
     "display": "void iec101_tick_1s(void)",
     "location": {
       "column": "6",
-      "line": "439",
+      "line": "555",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "iec101_tick_1s",
@@ -71768,13 +71768,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@14963@F@iec101_tick_1s@last",
+    "ID": "c:iec101.c@25099@F@iec101_tick_1s@last",
     "What": "Variable",
     "defdec": "Def",
     "display": "last",
     "location": {
       "column": "21",
-      "line": "440",
+      "line": "556",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "last",
@@ -71782,13 +71782,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@15125@F@iec101_tick_1s@i",
+    "ID": "c:iec101.c@25261@F@iec101_tick_1s@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "447",
+      "line": "563",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71796,13 +71796,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@15360@F@iec101_tick_1s@i",
+    "ID": "c:iec101.c@25496@F@iec101_tick_1s@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "455",
+      "line": "571",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71810,13 +71810,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@15451@F@iec101_tick_1s@delta",
+    "ID": "c:iec101.c@25587@F@iec101_tick_1s@delta",
     "What": "Variable",
     "defdec": "Def",
     "display": "delta",
     "location": {
       "column": "19",
-      "line": "457",
+      "line": "573",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "delta",
@@ -71830,7 +71830,7 @@
     "display": "void iec101_init(void)",
     "location": {
       "column": "6",
-      "line": "464",
+      "line": "588",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "iec101_init",
@@ -71838,13 +71838,13 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@15727@F@iec101_init@i",
+    "ID": "c:iec101.c@26447@F@iec101_init@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "467",
+      "line": "591",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
@@ -71852,353 +71852,17 @@
     "scope": null
   },
   {
-    "ID": "c:iec101.c@15824@F@iec101_init@i",
+    "ID": "c:iec101.c@26544@F@iec101_init@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "470",
+      "line": "594",
       "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\src\\iec101.c"
     },
     "name": "i",
     "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@29@macro@IEC101_H",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_H",
-    "location": {
-      "column": "9",
-      "line": "2",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_H",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@130@macro@IEC101_LINK_ADDR",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_LINK_ADDR",
-    "location": {
-      "column": "9",
-      "line": "7",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_LINK_ADDR",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@165@macro@IEC101_LINK_ADDR_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_LINK_ADDR_SIZE",
-    "location": {
-      "column": "9",
-      "line": "8",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_LINK_ADDR_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@252@macro@IEC101_COT_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_COT_SIZE",
-    "location": {
-      "column": "9",
-      "line": "9",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_COT_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@287@macro@IEC101_CA",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_CA",
-    "location": {
-      "column": "9",
-      "line": "10",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_CA",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@322@macro@IEC101_CA_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_CA_SIZE",
-    "location": {
-      "column": "9",
-      "line": "11",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_CA_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@357@macro@IEC101_IOA_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_IOA_SIZE",
-    "location": {
-      "column": "9",
-      "line": "12",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_IOA_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@392@macro@IEC101_DI_COUNT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_DI_COUNT",
-    "location": {
-      "column": "9",
-      "line": "13",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_DI_COUNT",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@428@macro@IEC101_AI_COUNT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_AI_COUNT",
-    "location": {
-      "column": "9",
-      "line": "14",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_AI_COUNT",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:iec101.h@463@macro@IEC101_QUEUE_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "IEC101_QUEUE_SIZE",
-    "location": {
-      "column": "9",
-      "line": "15",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "IEC101_QUEUE_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_init(void)",
-    "location": {
-      "column": "6",
-      "line": "17",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_init(void)",
-    "location": {
-      "column": "6",
-      "line": "17",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_parse_frame",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_parse_frame(uint8_t *, uint16_t)",
-    "location": {
-      "column": "6",
-      "line": "18",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_parse_frame",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_parse_frame",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_parse_frame(uint8_t *, uint16_t)",
-    "location": {
-      "column": "6",
-      "line": "18",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_parse_frame",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_tick_1s",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_tick_1s(void)",
-    "location": {
-      "column": "6",
-      "line": "19",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_tick_1s",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_tick_1s",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_tick_1s(void)",
-    "location": {
-      "column": "6",
-      "line": "19",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_tick_1s",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_tick_1ms",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_tick_1ms(void)",
-    "location": {
-      "column": "6",
-      "line": "20",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_tick_1ms",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_tick_1ms",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_tick_1ms(void)",
-    "location": {
-      "column": "6",
-      "line": "20",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_tick_1ms",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_get_time_ms",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint64_t iec101_get_time_ms(void)",
-    "location": {
-      "column": "10",
-      "line": "21",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_get_time_ms",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_get_time_ms",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint64_t iec101_get_time_ms(void)",
-    "location": {
-      "column": "10",
-      "line": "21",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_get_time_ms",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_is_time_synced",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t iec101_is_time_synced(void)",
-    "location": {
-      "column": "9",
-      "line": "22",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_is_time_synced",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_is_time_synced",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t iec101_is_time_synced(void)",
-    "location": {
-      "column": "9",
-      "line": "22",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_is_time_synced",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_send_dma",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_send_dma(uint8_t *, uint16_t)",
-    "location": {
-      "column": "6",
-      "line": "23",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_send_dma",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@iec101_send_dma",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void iec101_send_dma(uint8_t *, uint16_t)",
-    "location": {
-      "column": "6",
-      "line": "23",
-      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
-    },
-    "name": "iec101_send_dma",
-    "origin": "user_include",
     "scope": null
   },
   {
@@ -72605,6 +72269,342 @@
     },
     "name": "strstr",
     "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@29@macro@IEC101_H",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_H",
+    "location": {
+      "column": "9",
+      "line": "2",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_H",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@130@macro@IEC101_LINK_ADDR",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_LINK_ADDR",
+    "location": {
+      "column": "9",
+      "line": "7",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_LINK_ADDR",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@165@macro@IEC101_LINK_ADDR_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_LINK_ADDR_SIZE",
+    "location": {
+      "column": "9",
+      "line": "8",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_LINK_ADDR_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@252@macro@IEC101_COT_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_COT_SIZE",
+    "location": {
+      "column": "9",
+      "line": "9",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_COT_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@287@macro@IEC101_CA",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_CA",
+    "location": {
+      "column": "9",
+      "line": "10",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_CA",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@322@macro@IEC101_CA_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_CA_SIZE",
+    "location": {
+      "column": "9",
+      "line": "11",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_CA_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@357@macro@IEC101_IOA_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_IOA_SIZE",
+    "location": {
+      "column": "9",
+      "line": "12",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_IOA_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@392@macro@IEC101_DI_COUNT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_DI_COUNT",
+    "location": {
+      "column": "9",
+      "line": "13",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_DI_COUNT",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@428@macro@IEC101_AI_COUNT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_AI_COUNT",
+    "location": {
+      "column": "9",
+      "line": "14",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_AI_COUNT",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:iec101.h@463@macro@IEC101_QUEUE_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "IEC101_QUEUE_SIZE",
+    "location": {
+      "column": "9",
+      "line": "15",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "IEC101_QUEUE_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_init(void)",
+    "location": {
+      "column": "6",
+      "line": "17",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_init(void)",
+    "location": {
+      "column": "6",
+      "line": "17",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_parse_frame",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_parse_frame(uint8_t *, uint16_t)",
+    "location": {
+      "column": "6",
+      "line": "18",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_parse_frame",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_parse_frame",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_parse_frame(uint8_t *, uint16_t)",
+    "location": {
+      "column": "6",
+      "line": "18",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_parse_frame",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_tick_1s",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_tick_1s(void)",
+    "location": {
+      "column": "6",
+      "line": "19",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_tick_1s",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_tick_1s",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_tick_1s(void)",
+    "location": {
+      "column": "6",
+      "line": "19",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_tick_1s",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_tick_1ms",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_tick_1ms(void)",
+    "location": {
+      "column": "6",
+      "line": "20",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_tick_1ms",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_tick_1ms",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_tick_1ms(void)",
+    "location": {
+      "column": "6",
+      "line": "20",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_tick_1ms",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_get_time_ms",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint64_t iec101_get_time_ms(void)",
+    "location": {
+      "column": "10",
+      "line": "21",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_get_time_ms",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_get_time_ms",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint64_t iec101_get_time_ms(void)",
+    "location": {
+      "column": "10",
+      "line": "21",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_get_time_ms",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_is_time_synced",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t iec101_is_time_synced(void)",
+    "location": {
+      "column": "9",
+      "line": "22",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_is_time_synced",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_is_time_synced",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t iec101_is_time_synced(void)",
+    "location": {
+      "column": "9",
+      "line": "22",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_is_time_synced",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_send_dma",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_send_dma(uint8_t *, uint16_t)",
+    "location": {
+      "column": "6",
+      "line": "23",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_send_dma",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@iec101_send_dma",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void iec101_send_dma(uint8_t *, uint16_t)",
+    "location": {
+      "column": "6",
+      "line": "23",
+      "path": "E:\\work\\projets\\iec-101\\iec101-server\\project\\inc\\iec101.h"
+    },
+    "name": "iec101_send_dma",
+    "origin": "user_include",
     "scope": null
   },
   {
