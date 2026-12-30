@@ -1,0 +1,689 @@
+###############################################################################
+#
+# IAR ELF Linker V9.30.1.335/W64 for ARM                  30/Dec/2026  11:25:38
+# Copyright 2007-2022 IAR Systems AB.
+#
+#    Output file  =
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Exe\iec.out
+#    Map file     =
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\List\iec.map
+#    Command line =
+#        -f
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Exe\iec.out.rsp
+#        (E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_crm.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_debug.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_dma.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_flash.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_gpio.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user\at32f435_437_int.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_misc.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_pwc.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware\at32f435_437_usart.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user\at32f435_437_wk_config.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user\iec101.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user\main.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\cmsis\startup_at32f435_437.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\cmsis\system_at32f435_437.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user\wk_dma.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user\wk_system.o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user\wk_usart.o
+#        --no_out_extension -o
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Exe\iec.out
+#        --map
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\List\iec.map
+#        --config
+#        E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\AT32F437xD.icf
+#        --semihosting --entry __iar_program_start --vfe --text_out locale
+#        --cpu=Cortex-M4 --fpu=VFPv4_sp)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because --advanced_heap
+was not specified and the application did not appear to
+be primarily optimized for speed.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x806'ffff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block HEAP with size = 512, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2007'ffff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                       0x20c
+  .intvec            ro code   0x800'0000   0x20c  startup_at32f435_437.o [1]
+                             - 0x800'020c   0x20c
+
+"P1":                                      0x2368
+  .text              ro code   0x800'020c   0x994  iec101.o [3]
+  .text              ro code   0x800'0ba0    0x66  ABImemset.o [6]
+  .text              ro code   0x800'0c06    0x2a  copy_init3.o [6]
+  .text              ro code   0x800'0c30    0xe0  mktime64.o [4]
+  .text              ro code   0x800'0d10    0xa6  ABImemcpy.o [6]
+  .text              ro code   0x800'0db8   0x170  main.o [3]
+  .text              ro code   0x800'0f28    0xcc  xDaysTo64.o [4]
+  .text              ro code   0x800'0ff4   0x158  xttotm64.o [4]
+  .text              ro code   0x800'114c     0x4  xTzoff_nop.o [4]
+  .text              ro code   0x800'1150   0x212  at32f435_437_wk_config.o [3]
+  .text              ro code   0x800'1364    0x4c  wk_system.o [3]
+  .text              ro code   0x800'13b0    0xbc  wk_usart.o [3]
+  .text              ro code   0x800'146c   0x236  at32f435_437_usart.o [2]
+  .text              ro code   0x800'16a4   0x188  at32f435_437_dma.o [2]
+  .text              ro code   0x800'182c    0xce  wk_dma.o [3]
+  .text              ro code   0x800'18fa    0x2a  wk_system.o [3]
+  .text              ro code   0x800'1924   0x274  I64DivMod.o [6]
+  .text              ro code   0x800'1b98     0x6  xisdst_nop64.o [4]
+  .text              ro code   0x800'1ba0   0x35c  at32f435_437_crm.o [2]
+  .text              ro code   0x800'1efc   0x160  system_at32f435_437.o [1]
+  .text              ro code   0x800'205c   0x10c  at32f435_437_misc.o [2]
+  .text              ro code   0x800'2168    0xe8  at32f435_437_gpio.o [2]
+  .text              ro code   0x800'2250    0x28  wk_system.o [3]
+  .text              ro code   0x800'2278     0x2  I64DivZer.o [6]
+  .text              ro code   0x800'227a    0x38  zero_init3.o [6]
+  .text              ro code   0x800'22b4    0x28  data_init.o [6]
+  .text              ro code   0x800'22dc    0x22  fpinit_M.o [5]
+  .iar.init_table    const     0x800'2300    0x24  - Linker created -
+  .text              ro code   0x800'2324    0x1e  cmain.o [6]
+  .text              ro code   0x800'2342     0x4  low_level_init.o [4]
+  .text              ro code   0x800'2346     0x4  exit.o [4]
+  .text              ro code   0x800'234c     0xa  cexit.o [6]
+  .text              ro code   0x800'2358    0x14  exit.o [7]
+  .text              ro code   0x800'236c    0x1c  at32f435_437_int.o [3]
+  .text              ro code   0x800'2388    0x1c  cstartup_M.o [6]
+  .rodata            const     0x800'23a4    0x10  at32f435_437_crm.o [2]
+  .rodata            const     0x800'23b4    0x10  system_at32f435_437.o [1]
+  .text              ro code   0x800'23c4    0x10  startup_at32f435_437.o [1]
+  Initializer bytes  const     0x800'23d4     0xc  <for P2-1>
+  .rodata            const     0x800'23e0     0x8  at32f435_437_crm.o [2]
+  .rodata            const     0x800'23e8     0x8  at32f435_437_crm.o [2]
+  .rodata            const     0x800'23f0     0x8  at32f435_437_crm.o [2]
+  .rodata            const     0x800'23f8     0x8  system_at32f435_437.o [1]
+  .text              ro code   0x800'2400     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2404     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2408     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'240c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2410     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2414     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2418     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'241c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2420     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2424     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2428     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'242c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2430     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2434     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2438     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'243c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2440     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2444     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2448     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'244c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2450     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2454     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2458     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'245c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2460     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2464     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2468     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'246c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2470     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2474     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2478     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'247c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2480     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2484     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2488     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'248c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2490     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2494     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2498     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'249c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24a0     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24a4     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24a8     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24ac     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24b0     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24b4     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24b8     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24bc     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24c0     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24c4     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24c8     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24cc     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24d0     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24d4     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24d8     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24dc     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24e0     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24e4     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24e8     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24ec     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24f0     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24f4     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24f8     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'24fc     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2500     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2504     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2508     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'250c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2510     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2514     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2518     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'251c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2520     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2524     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2528     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'252c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2530     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2534     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2538     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'253c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2540     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2544     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2548     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'254c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2550     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2554     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2558     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'255c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2560     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2564     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2568     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'256c     0x4  startup_at32f435_437.o [1]
+  .text              ro code   0x800'2570     0x4  startup_at32f435_437.o [1]
+  .rodata            const     0x800'2574     0x0  zero_init3.o [6]
+  .rodata            const     0x800'2574     0x0  copy_init3.o [6]
+                             - 0x800'2574  0x2368
+
+"P2", part 1 of 3:                            0xc
+  P2-1                        0x2000'0000     0x9  <Init block>
+    .data            inited   0x2000'0000     0x4  iec101.o [3]
+    .data            inited   0x2000'0004     0x4  system_at32f435_437.o [1]
+    .data            inited   0x2000'0008     0x1  iec101.o [3]
+                            - 0x2000'0009     0x9
+
+"P2", part 2 of 3:                          0x974
+  .bss               zero     0x2000'000c   0x500  iec101.o [3]
+  .bss               zero     0x2000'050c   0x200  main.o [3]
+  .bss               zero     0x2000'070c   0x140  iec101.o [3]
+  .bss               zero     0x2000'084c    0x50  iec101.o [3]
+  .bss               zero     0x2000'089c    0x50  iec101.o [3]
+  .bss               zero     0x2000'08ec    0x2c  xttotm64.o [4]
+  .bss               zero     0x2000'0918    0x20  iec101.o [3]
+  .bss               zero     0x2000'0938    0x10  iec101.o [3]
+  .bss               zero     0x2000'0948     0x4  iec101.o [3]
+  .bss               zero     0x2000'0950     0x8  iec101.o [3]
+  .bss               zero     0x2000'0958     0x8  iec101.o [3]
+  .bss               zero     0x2000'0960     0x8  iec101.o [3]
+  .bss               zero     0x2000'0968     0x8  iec101.o [3]
+  .bss               zero     0x2000'0970     0x4  iec101.o [3]
+  .bss               zero     0x2000'0974     0x4  wk_system.o [3]
+  .bss               zero     0x2000'0978     0x2  iec101.o [3]
+  .bss               zero     0x2000'097a     0x2  iec101.o [3]
+  .bss               zero     0x2000'097c     0x2  iec101.o [3]
+  .bss               zero     0x2000'097e     0x1  iec101.o [3]
+  .bss               zero     0x2000'097f     0x1  iec101.o [3]
+                            - 0x2000'0980   0x974
+
+"P2", part 3 of 3:                          0x400
+  CSTACK                      0x2000'0980   0x400  <Block>
+    CSTACK           uninit   0x2000'0980   0x400  <Block tail>
+                            - 0x2000'0d80   0x400
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+   0x800'2574   0x806'ffff  0x6'da8c
+  0x2000'0d80  0x2007'ffff  0x7'f280
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x974:
+          0x2000'000c  0x974
+
+Copy (__iar_copy_init3)
+    1 source range, total size 0xc (133% of destination):
+           0x800'23d4    0xc
+    1 destination range, total size 0x9:
+          0x2000'0000    0x9
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                    ro code  ro data  rw data
+    ------                    -------  -------  -------
+command line/config:
+    ---------------------------------------------------
+    Total:
+
+E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\cmsis: [1]
+    startup_at32f435_437.o        912
+    system_at32f435_437.o         352       28        4
+    ---------------------------------------------------
+    Total:                      1'264       28        4
+
+E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware: [2]
+    at32f435_437_crm.o            860       40
+    at32f435_437_dma.o            392
+    at32f435_437_gpio.o           232
+    at32f435_437_misc.o           268
+    at32f435_437_usart.o          566
+    ---------------------------------------------------
+    Total:                      2'318       40
+
+E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user: [3]
+    at32f435_437_int.o             28
+    at32f435_437_wk_config.o      530
+    iec101.o                    2'452        5    1'861
+    main.o                        368               512
+    wk_dma.o                      206
+    wk_system.o                   158                 4
+    wk_usart.o                    188
+    ---------------------------------------------------
+    Total:                      3'930        5    2'377
+
+dl7M_tlf.a: [4]
+    exit.o                          4
+    low_level_init.o                4
+    mktime64.o                    224
+    xDaysTo64.o                   204
+    xTzoff_nop.o                    4
+    xisdst_nop64.o                  6
+    xttotm64.o                    344                44
+    ---------------------------------------------------
+    Total:                        790                44
+
+m7M_tls.a: [5]
+    fpinit_M.o                     34
+    ---------------------------------------------------
+    Total:                         34
+
+rt7M_tl.a: [6]
+    ABImemcpy.o                   166
+    ABImemset.o                   102
+    I64DivMod.o                   628
+    I64DivZer.o                     2
+    cexit.o                        10
+    cmain.o                        30
+    copy_init3.o                   42
+    cstartup_M.o                   28
+    data_init.o                    40
+    zero_init3.o                   56
+    ---------------------------------------------------
+    Total:                      1'104
+
+shb_l.a: [7]
+    exit.o                         20
+    ---------------------------------------------------
+    Total:                         20
+
+    Gaps                           14        2        4
+    Linker created                          39    1'024
+-------------------------------------------------------
+    Grand Total:                9'474      114    3'453
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base    0x800'2300          --   Gb  - Linker created -
+.iar.init_table$$Limit   0x800'2324          --   Gb  - Linker created -
+?main                    0x800'2325         Code  Gb  cmain.o [6]
+ACC_IRQHandler           0x800'2545         Code  Wk  startup_at32f435_437.o [1]
+ADC1_2_3_IRQHandler      0x800'2449         Code  Wk  startup_at32f435_437.o [1]
+BusFault_Handler         0x800'2373    0x2  Code  Gb  at32f435_437_int.o [3]
+CAN1_RX0_IRQHandler      0x800'2451         Code  Wk  startup_at32f435_437.o [1]
+CAN1_RX1_IRQHandler      0x800'2455         Code  Wk  startup_at32f435_437.o [1]
+CAN1_SE_IRQHandler       0x800'2459         Code  Wk  startup_at32f435_437.o [1]
+CAN1_TX_IRQHandler       0x800'244d         Code  Wk  startup_at32f435_437.o [1]
+CAN2_RX0_IRQHandler      0x800'24f5         Code  Wk  startup_at32f435_437.o [1]
+CAN2_RX1_IRQHandler      0x800'24f9         Code  Wk  startup_at32f435_437.o [1]
+CAN2_SE_IRQHandler       0x800'24fd         Code  Wk  startup_at32f435_437.o [1]
+CAN2_TX_IRQHandler       0x800'24f1         Code  Wk  startup_at32f435_437.o [1]
+CRM_IRQHandler           0x800'2415         Code  Wk  startup_at32f435_437.o [1]
+CSTACK$$Base            0x2000'0980          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'0d80          --   Gb  - Linker created -
+DMA1_Channel1_IRQHandler
+                         0x800'24dd         Code  Wk  startup_at32f435_437.o [1]
+DMA1_Channel2_IRQHandler
+                         0x800'2385    0x2  Code  Gb  at32f435_437_int.o [3]
+DMA1_Channel3_IRQHandler
+                         0x800'2387    0x2  Code  Gb  at32f435_437_int.o [3]
+DMA1_Channel4_IRQHandler
+                         0x800'24e1         Code  Wk  startup_at32f435_437.o [1]
+DMA1_Channel5_IRQHandler
+                         0x800'24e5         Code  Wk  startup_at32f435_437.o [1]
+DMA1_Channel6_IRQHandler
+                         0x800'2505         Code  Wk  startup_at32f435_437.o [1]
+DMA1_Channel7_IRQHandler
+                         0x800'2509         Code  Wk  startup_at32f435_437.o [1]
+DMA2_Channel1_IRQHandler
+                         0x800'2559         Code  Wk  startup_at32f435_437.o [1]
+DMA2_Channel2_IRQHandler
+                         0x800'255d         Code  Wk  startup_at32f435_437.o [1]
+DMA2_Channel3_IRQHandler
+                         0x800'2561         Code  Wk  startup_at32f435_437.o [1]
+DMA2_Channel4_IRQHandler
+                         0x800'2565         Code  Wk  startup_at32f435_437.o [1]
+DMA2_Channel5_IRQHandler
+                         0x800'2569         Code  Wk  startup_at32f435_437.o [1]
+DMA2_Channel6_IRQHandler
+                         0x800'256d         Code  Wk  startup_at32f435_437.o [1]
+DMA2_Channel7_IRQHandler
+                         0x800'2571         Code  Wk  startup_at32f435_437.o [1]
+DMAMUX_IRQHandler        0x800'253d         Code  Wk  startup_at32f435_437.o [1]
+DVP_IRQHandler           0x800'2521         Code  Wk  startup_at32f435_437.o [1]
+DebugMon_Handler         0x800'2379    0x2  Code  Gb  at32f435_437_int.o [3]
+EDMA_Stream1_IRQHandler
+                         0x800'242d         Code  Wk  startup_at32f435_437.o [1]
+EDMA_Stream2_IRQHandler
+                         0x800'2431         Code  Wk  startup_at32f435_437.o [1]
+EDMA_Stream3_IRQHandler
+                         0x800'2435         Code  Wk  startup_at32f435_437.o [1]
+EDMA_Stream4_IRQHandler
+                         0x800'2439         Code  Wk  startup_at32f435_437.o [1]
+EDMA_Stream5_IRQHandler
+                         0x800'243d         Code  Wk  startup_at32f435_437.o [1]
+EDMA_Stream6_IRQHandler
+                         0x800'2441         Code  Wk  startup_at32f435_437.o [1]
+EDMA_Stream7_IRQHandler
+                         0x800'2445         Code  Wk  startup_at32f435_437.o [1]
+EDMA_Stream8_IRQHandler
+                         0x800'24b9         Code  Wk  startup_at32f435_437.o [1]
+EMAC_IRQHandler          0x800'24e9         Code  Wk  startup_at32f435_437.o [1]
+EMAC_WKUP_IRQHandler     0x800'24ed         Code  Wk  startup_at32f435_437.o [1]
+ERTCAlarm_IRQHandler     0x800'24a1         Code  Wk  startup_at32f435_437.o [1]
+ERTC_WKUP_IRQHandler     0x800'240d         Code  Wk  startup_at32f435_437.o [1]
+EXINT0_IRQHandler        0x800'2419         Code  Wk  startup_at32f435_437.o [1]
+EXINT15_10_IRQHandler    0x800'249d         Code  Wk  startup_at32f435_437.o [1]
+EXINT1_IRQHandler        0x800'241d         Code  Wk  startup_at32f435_437.o [1]
+EXINT2_IRQHandler        0x800'2421         Code  Wk  startup_at32f435_437.o [1]
+EXINT3_IRQHandler        0x800'2425         Code  Wk  startup_at32f435_437.o [1]
+EXINT4_IRQHandler        0x800'2429         Code  Wk  startup_at32f435_437.o [1]
+EXINT9_5_IRQHandler      0x800'245d         Code  Wk  startup_at32f435_437.o [1]
+FLASH_IRQHandler         0x800'2411         Code  Wk  startup_at32f435_437.o [1]
+FPU_IRQHandler           0x800'2525         Code  Wk  startup_at32f435_437.o [1]
+HardFault_Handler        0x800'236f    0x2  Code  Gb  at32f435_437_int.o [3]
+I2C1_ERR_IRQHandler      0x800'2481         Code  Wk  startup_at32f435_437.o [1]
+I2C1_EVT_IRQHandler      0x800'247d         Code  Wk  startup_at32f435_437.o [1]
+I2C2_ERR_IRQHandler      0x800'2489         Code  Wk  startup_at32f435_437.o [1]
+I2C2_EVT_IRQHandler      0x800'2485         Code  Wk  startup_at32f435_437.o [1]
+I2C3_ERR_IRQHandler      0x800'2515         Code  Wk  startup_at32f435_437.o [1]
+I2C3_EVT_IRQHandler      0x800'2511         Code  Wk  startup_at32f435_437.o [1]
+MemManage_Handler        0x800'2371    0x2  Code  Gb  at32f435_437_int.o [3]
+NMI_Handler              0x800'236d    0x2  Code  Gb  at32f435_437_int.o [3]
+NVIC_EncodePriority      0x800'20c1   0x3c  Code  Lc  at32f435_437_misc.o [2]
+NVIC_EncodePriority      0x800'117f   0x3c  Code  Lc  at32f435_437_wk_config.o [3]
+OTGFS1_IRQHandler        0x800'2501         Code  Wk  startup_at32f435_437.o [1]
+OTGFS1_WKUP_IRQHandler   0x800'24a5         Code  Wk  startup_at32f435_437.o [1]
+OTGFS2_IRQHandler        0x800'251d         Code  Wk  startup_at32f435_437.o [1]
+OTGFS2_WKUP_IRQHandler   0x800'2519         Code  Wk  startup_at32f435_437.o [1]
+PVM_IRQHandler           0x800'2405         Code  Wk  startup_at32f435_437.o [1]
+PendSV_Handler           0x800'237b    0x2  Code  Gb  at32f435_437_int.o [3]
+QSPI1_IRQHandler         0x800'2539         Code  Wk  startup_at32f435_437.o [1]
+QSPI2_IRQHandler         0x800'2535         Code  Wk  startup_at32f435_437.o [1]
+Region$$Table$$Base      0x800'2300          --   Gb  - Linker created -
+Region$$Table$$Limit     0x800'2324          --   Gb  - Linker created -
+Reset_Handler            0x800'23c5         Code  Wk  startup_at32f435_437.o [1]
+SDIO1_IRQHandler         0x800'24c1         Code  Wk  startup_at32f435_437.o [1]
+SDIO2_IRQHandler         0x800'2541         Code  Wk  startup_at32f435_437.o [1]
+SPI1_IRQHandler          0x800'248d         Code  Wk  startup_at32f435_437.o [1]
+SPI2_I2S2EXT_IRQHandler
+                         0x800'2491         Code  Wk  startup_at32f435_437.o [1]
+SPI3_I2S3EXT_IRQHandler
+                         0x800'24c9         Code  Wk  startup_at32f435_437.o [1]
+SPI4_IRQHandler          0x800'2531         Code  Wk  startup_at32f435_437.o [1]
+SVC_Handler              0x800'2377    0x2  Code  Gb  at32f435_437_int.o [3]
+SysTick_Handler          0x800'237d    0x8  Code  Gb  at32f435_437_int.o [3]
+SystemInit               0x800'1efd   0x78  Code  Gb  system_at32f435_437.o [1]
+TAMP_STAMP_IRQHandler    0x800'2409         Code  Wk  startup_at32f435_437.o [1]
+TMR1_BRK_TMR9_IRQHandler
+                         0x800'2461         Code  Wk  startup_at32f435_437.o [1]
+TMR1_CH_IRQHandler       0x800'246d         Code  Wk  startup_at32f435_437.o [1]
+TMR1_OVF_TMR10_IRQHandler
+                         0x800'2465         Code  Wk  startup_at32f435_437.o [1]
+TMR1_TRG_HALL_TMR11_IRQHandler
+                         0x800'2469         Code  Wk  startup_at32f435_437.o [1]
+TMR20_BRK_IRQHandler     0x800'2549         Code  Wk  startup_at32f435_437.o [1]
+TMR20_CH_IRQHandler      0x800'2555         Code  Wk  startup_at32f435_437.o [1]
+TMR20_OVF_IRQHandler     0x800'254d         Code  Wk  startup_at32f435_437.o [1]
+TMR20_TRG_HALL_IRQHandler
+                         0x800'2551         Code  Wk  startup_at32f435_437.o [1]
+TMR2_GLOBAL_IRQHandler   0x800'2471         Code  Wk  startup_at32f435_437.o [1]
+TMR3_GLOBAL_IRQHandler   0x800'2475         Code  Wk  startup_at32f435_437.o [1]
+TMR4_GLOBAL_IRQHandler   0x800'2479         Code  Wk  startup_at32f435_437.o [1]
+TMR5_GLOBAL_IRQHandler   0x800'24c5         Code  Wk  startup_at32f435_437.o [1]
+TMR6_DAC_GLOBAL_IRQHandler
+                         0x800'24d5         Code  Wk  startup_at32f435_437.o [1]
+TMR7_GLOBAL_IRQHandler   0x800'24d9         Code  Wk  startup_at32f435_437.o [1]
+TMR8_BRK_TMR12_IRQHandler
+                         0x800'24a9         Code  Wk  startup_at32f435_437.o [1]
+TMR8_CH_IRQHandler       0x800'24b5         Code  Wk  startup_at32f435_437.o [1]
+TMR8_OVF_TMR13_IRQHandler
+                         0x800'24ad         Code  Wk  startup_at32f435_437.o [1]
+TMR8_TRG_HALL_TMR14_IRQHandler
+                         0x800'24b1         Code  Wk  startup_at32f435_437.o [1]
+UART4_IRQHandler         0x800'24cd         Code  Wk  startup_at32f435_437.o [1]
+UART5_IRQHandler         0x800'24d1         Code  Wk  startup_at32f435_437.o [1]
+UART7_IRQHandler         0x800'2529         Code  Wk  startup_at32f435_437.o [1]
+UART8_IRQHandler         0x800'252d         Code  Wk  startup_at32f435_437.o [1]
+USART1_IRQHandler        0x800'0e8d   0x5c  Code  Gb  main.o [3]
+USART2_IRQHandler        0x800'2495         Code  Wk  startup_at32f435_437.o [1]
+USART3_IRQHandler        0x800'2499         Code  Wk  startup_at32f435_437.o [1]
+USART6_IRQHandler        0x800'250d         Code  Wk  startup_at32f435_437.o [1]
+UsageFault_Handler       0x800'2375    0x2  Code  Gb  at32f435_437_int.o [3]
+WWDT_IRQHandler          0x800'2401         Code  Wk  startup_at32f435_437.o [1]
+XMC_IRQHandler           0x800'24bd         Code  Wk  startup_at32f435_437.o [1]
+_Ttotm_ts               0x2000'08ec   0x2c  Data  Lc  xttotm64.o [4]
+_Tzoff                   0x800'114d    0x4  Code  Gb  xTzoff_nop.o [4]
+__NVIC_EnableIRQ         0x800'2081   0x1c  Code  Lc  at32f435_437_misc.o [2]
+__NVIC_GetPriorityGrouping
+                         0x800'2077    0xa  Code  Lc  at32f435_437_misc.o [2]
+__NVIC_GetPriorityGrouping
+                         0x800'1151    0xa  Code  Lc  at32f435_437_wk_config.o [3]
+__NVIC_SetPriority       0x800'209d   0x24  Code  Lc  at32f435_437_misc.o [2]
+__NVIC_SetPriority       0x800'115b   0x24  Code  Lc  at32f435_437_wk_config.o [3]
+__NVIC_SetPriorityGrouping
+                         0x800'205d   0x1a  Code  Lc  at32f435_437_misc.o [2]
+__aeabi_ldiv0            0x800'2279         Code  Gb  I64DivZer.o [6]
+__aeabi_ldivmod          0x800'1925         Code  Gb  I64DivMod.o [6]
+__aeabi_memcpy           0x800'0d11         Code  Gb  ABImemcpy.o [6]
+__aeabi_memcpy4          0x800'0d31         Code  Gb  ABImemcpy.o [6]
+__aeabi_memcpy8          0x800'0d31         Code  Gb  ABImemcpy.o [6]
+__aeabi_memset           0x800'0ba1         Code  Gb  ABImemset.o [6]
+__aeabi_uldivmod         0x800'1969         Code  Gb  I64DivMod.o [6]
+__cmain                  0x800'2325         Code  Gb  cmain.o [6]
+__exit                   0x800'2359   0x14  Code  Gb  exit.o [7]
+__iar_Daysto64           0x800'0f5d   0x66  Code  Gb  xDaysTo64.o [4]
+__iar_Isdst64            0x800'1b99    0x6  Code  Gb  xisdst_nop64.o [4]
+__iar_Memset             0x800'0ba1         Code  Gb  ABImemset.o [6]
+__iar_Memset_word        0x800'0ba9         Code  Gb  ABImemset.o [6]
+__iar_MonTab64           0x800'0f29   0x34  Code  Gb  xDaysTo64.o [4]
+__iar_Ttotm64            0x800'0ff5  0x158  Code  Gb  xttotm64.o [4]
+__iar_copy_init3         0x800'0c07   0x2a  Code  Gb  copy_init3.o [6]
+__iar_data_init3         0x800'22b5   0x28  Code  Gb  data_init.o [6]
+__iar_init_vfp           0x800'22dd         Code  Gb  fpinit_M.o [5]
+__iar_program_start      0x800'2389         Code  Gb  cstartup_M.o [6]
+__iar_zero_init3         0x800'227b   0x38  Code  Gb  zero_init3.o [6]
+__low_level_init         0x800'2343    0x4  Code  Gb  low_level_init.o [4]
+__mktime64               0x800'0c31   0xe0  Code  Gb  mktime64.o [4]
+__vector_table           0x800'0000         Data  Gb  startup_at32f435_437.o [1]
+_call_main               0x800'2331         Code  Gb  cmain.o [6]
+_exit                    0x800'234d         Code  Gb  cexit.o [6]
+ai_state                0x2000'0918   0x20  Data  Lc  iec101.o [3]
+build_fixed_resp         0x800'0391   0x40  Code  Lc  iec101.o [3]
+crm_ahb_div_set          0x800'1ceb    0xe  Code  Gb  at32f435_437_crm.o [2]
+crm_apb1_div_set         0x800'1cf9    0xe  Code  Gb  at32f435_437_crm.o [2]
+crm_apb2_div_set         0x800'1d07    0xe  Code  Gb  at32f435_437_crm.o [2]
+crm_auto_step_mode_enable
+                         0x800'1d15   0x22  Code  Gb  at32f435_437_crm.o [2]
+crm_clock_source_enable
+                         0x800'1c85   0x66  Code  Gb  at32f435_437_crm.o [2]
+crm_clocks_freq_get      0x800'1df7   0xc6  Code  Gb  at32f435_437_crm.o [2]
+crm_clocks_freq_get::ahb_apb1_div_table
+                         0x800'23e0    0x8  Data  Lc  at32f435_437_crm.o [2]
+crm_clocks_freq_get::ahb_apb2_div_table
+                         0x800'23e8    0x8  Data  Lc  at32f435_437_crm.o [2]
+crm_clocks_freq_get::pll_fr_table
+                         0x800'23f0    0x8  Data  Lc  at32f435_437_crm.o [2]
+crm_clocks_freq_get::sclk_ahb_div_table
+                         0x800'23a4   0x10  Data  Lc  at32f435_437_crm.o [2]
+crm_flag_get             0x800'1c15   0x2e  Code  Gb  at32f435_437_crm.o [2]
+crm_hick_divider_select
+                         0x800'1d37   0x42  Code  Gb  at32f435_437_crm.o [2]
+crm_periph_clock_enable
+                         0x800'1c43   0x42  Code  Gb  at32f435_437_crm.o [2]
+crm_pll_config           0x800'1d79   0x3e  Code  Gb  at32f435_437_crm.o [2]
+crm_reset                0x800'1ba1   0x74  Code  Gb  at32f435_437_crm.o [2]
+crm_sysclk_switch        0x800'1db7   0x34  Code  Gb  at32f435_437_crm.o [2]
+crm_sysclk_switch_status_get
+                         0x800'1deb    0xc  Code  Gb  at32f435_437_crm.o [2]
+di_state                0x2000'0938   0x10  Data  Lc  iec101.o [3]
+dma_channel_enable       0x800'171d    0xc  Code  Gb  at32f435_437_dma.o [2]
+dma_data_number_get      0x800'1717    0x6  Code  Gb  at32f435_437_dma.o [2]
+dma_default_para_init    0x800'175d   0x2a  Code  Gb  at32f435_437_dma.o [2]
+dma_flag_clear           0x800'1747   0x16  Code  Gb  at32f435_437_dma.o [2]
+dma_flag_get             0x800'1729   0x1e  Code  Gb  at32f435_437_dma.o [2]
+dma_init                 0x800'1787   0x76  Code  Gb  at32f435_437_dma.o [2]
+dma_reset                0x800'16a5   0x72  Code  Gb  at32f435_437_dma.o [2]
+dmamux_enable            0x800'17fd   0x10  Code  Gb  at32f435_437_dma.o [2]
+dmamux_init              0x800'180d    0xa  Code  Gb  at32f435_437_dma.o [2]
+evt_count               0x2000'097c    0x2  Data  Lc  iec101.o [3]
+evt_head                0x2000'0978    0x2  Data  Lc  iec101.o [3]
+evt_queue               0x2000'000c  0x500  Data  Lc  iec101.o [3]
+evt_tail                0x2000'097a    0x2  Data  Lc  iec101.o [3]
+exit                     0x800'2347    0x4  Code  Gb  exit.o [4]
+g_epoch_ms              0x2000'0950    0x8  Data  Lc  iec101.o [3]
+g_seconds               0x2000'0948    0x4  Data  Gb  iec101.o [3]
+g_time_synced           0x2000'097e    0x1  Data  Lc  iec101.o [3]
+gi_step                 0x2000'097f    0x1  Data  Lc  iec101.o [3]
+gpio_default_para_init   0x800'21e5   0x18  Code  Gb  at32f435_437_gpio.o [2]
+gpio_init                0x800'2169   0x7c  Code  Gb  at32f435_437_gpio.o [2]
+gpio_pin_mux_config      0x800'21fd   0x54  Code  Gb  at32f435_437_gpio.o [2]
+has_class1_data          0x800'02d9   0x1e  Code  Lc  iec101.o [3]
+iec101_init              0x800'0af9   0x4a  Code  Gb  iec101.o [3]
+iec101_parse_frame       0x800'0905  0x140  Code  Gb  iec101.o [3]
+iec101_parse_frame{5}{6}{7}{8}{9}::frame
+                        0x2000'089c   0x50  Data  Lc  iec101.o [3]
+iec101_send_dma          0x800'0e3b   0x52  Code  Gb  main.o [3]
+iec101_tick_1ms          0x800'020d   0x14  Code  Gb  iec101.o [3]
+iec101_tick_1s           0x800'0a49   0xb0  Code  Gb  iec101.o [3]
+iec101_tick_1s::last    0x2000'0970    0x4  Data  Lc  iec101.o [3]
+lmos                     0x800'0fc4   0x18  Data  Lc  xDaysTo64.o [4]
+main                     0x800'0db9   0x82  Code  Gb  main.o [3]
+mktime                   0x800'0c31   0xe0  Code  Gb  mktime64.o [4]
+mos                      0x800'0fdc   0x18  Data  Lc  xDaysTo64.o [4]
+my_rand                  0x800'02bd   0x1c  Code  Lc  iec101.o [3]
+nvic_irq_enable          0x800'20fd   0x2a  Code  Gb  at32f435_437_misc.o [2]
+nvic_priority_group_config
+                         0x800'2127    0xa  Code  Gb  at32f435_437_misc.o [2]
+parse_cp56time2a         0x800'0237   0x86  Code  Lc  iec101.o [3]
+push_event_ai            0x800'03d1   0x6c  Code  Lc  iec101.o [3]
+push_event_di            0x800'0485   0x6a  Code  Lc  iec101.o [3]
+put_ca                   0x800'0305    0xc  Code  Lc  iec101.o [3]
+put_cot                  0x800'02f7    0xe  Code  Lc  iec101.o [3]
+put_float                0x800'043d   0x48  Code  Lc  iec101.o [3]
+put_ioa                  0x800'0311    0xe  Code  Lc  iec101.o [3]
+respond_class1           0x800'0553  0x33e  Code  Lc  iec101.o [3]
+respond_class1::frame   0x2000'070c  0x140  Data  Lc  iec101.o [3]
+respond_unknown_type     0x800'0891   0x74  Code  Lc  iec101.o [3]
+respond_unknown_type::frame
+                        0x2000'084c   0x50  Data  Lc  iec101.o [3]
+rng_state               0x2000'0000    0x4  Data  Lc  iec101.o [3]
+rx_buf                  0x2000'050c  0x200  Data  Lc  main.o [3]
+send_ack_e5              0x800'052b    0xe  Code  Lc  iec101.o [3]
+send_ack_e5::ack        0x2000'0008    0x1  Data  Lc  iec101.o [3]
+send_no_data             0x800'0539   0x1a  Code  Lc  iec101.o [3]
+send_no_data::resp      0x2000'0968    0x8  Data  Lc  iec101.o [3]
+send_reset_confirm       0x800'04ef   0x22  Code  Lc  iec101.o [3]
+send_reset_confirm::resp
+                        0x2000'0958    0x8  Data  Lc  iec101.o [3]
+send_status_link         0x800'0511   0x1a  Code  Lc  iec101.o [3]
+send_status_link::resp  0x2000'0960    0x8  Data  Lc  iec101.o [3]
+set_time_ms              0x800'0221   0x16  Code  Lc  iec101.o [3]
+system_core_clock       0x2000'0004    0x4  Data  Gb  system_at32f435_437.o [1]
+system_core_clock_update
+                         0x800'1f75   0xb0  Code  Gb  system_at32f435_437.o [1]
+system_core_clock_update::pll_fr_table
+                         0x800'23f8    0x8  Data  Lc  system_at32f435_437.o [1]
+system_core_clock_update::sys_ahb_div_table
+                         0x800'23b4   0x10  Data  Lc  system_at32f435_437.o [1]
+systick_clock_source_config
+                         0x800'2131   0x1e  Code  Gb  at32f435_437_misc.o [2]
+ticks_count_us          0x2000'0974    0x4  Data  Gb  wk_system.o [3]
+usart_dma_receiver_enable
+                         0x800'1609    0xe  Code  Gb  at32f435_437_usart.o [2]
+usart_dma_transmitter_enable
+                         0x800'15fb    0xe  Code  Gb  at32f435_437_usart.o [2]
+usart_enable             0x800'1597    0xe  Code  Gb  at32f435_437_usart.o [2]
+usart_flag_get           0x800'1695    0xe  Code  Gb  at32f435_437_usart.o [2]
+usart_hardware_flow_control_set
+                         0x800'1617   0x7e  Code  Gb  at32f435_437_usart.o [2]
+usart_init               0x800'146d   0xc0  Code  Gb  at32f435_437_usart.o [2]
+usart_interrupt_enable   0x800'15c1   0x3a  Code  Gb  at32f435_437_usart.o [2]
+usart_parity_selection_config
+                         0x800'1539   0x5e  Code  Gb  at32f435_437_usart.o [2]
+usart_receiver_enable    0x800'15b3    0xe  Code  Gb  at32f435_437_usart.o [2]
+usart_transmitter_enable
+                         0x800'15a5    0xe  Code  Gb  at32f435_437_usart.o [2]
+wk_delay_ms              0x800'18fb   0x2a  Code  Wk  wk_system.o [3]
+wk_delay_us              0x800'2251   0x28  Code  Wk  wk_system.o [3]
+wk_dma1_channel2_init    0x800'182d   0x58  Code  Gb  wk_dma.o [3]
+wk_dma1_channel3_init    0x800'1885   0x58  Code  Gb  wk_dma.o [3]
+wk_dma_channel_config    0x800'18f1    0xa  Code  Gb  wk_dma.o [3]
+wk_nvic_config           0x800'12a1   0xc2  Code  Gb  at32f435_437_wk_config.o [3]
+wk_periph_clock_config   0x800'1251   0x26  Code  Gb  at32f435_437_wk_config.o [3]
+wk_system_clock_config   0x800'11bb   0x96  Code  Gb  at32f435_437_wk_config.o [3]
+wk_timebase_init         0x800'1365   0x4c  Code  Wk  wk_system.o [3]
+wk_usart1_init           0x800'13b1   0xbc  Code  Gb  wk_usart.o [3]
+wrap_ft12                0x800'031f   0x72  Code  Lc  iec101.o [3]
+
+
+[1] = E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\cmsis
+[2] = E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\firmware
+[3] = E:\work\projets\iec-101\iec101-server\project\IAR_V9.3\iec\Obj\user
+[4] = dl7M_tlf.a
+[5] = m7M_tls.a
+[6] = rt7M_tl.a
+[7] = shb_l.a
+
+  9'474 bytes of readonly  code memory
+    114 bytes of readonly  data memory
+  3'453 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
