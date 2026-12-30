@@ -207,5 +207,3 @@ IEC101 client  events=42  (Ctrl+C to stop)
 - `iec101_tick_1ms()` вызывается из прерывания системного таймера 1 кГц.
 - `mktime()` в `parse_cp56time2a()` использует локальную таймзону;
   для UTC нужно `timegm()` или `TZ=UTC`.
-- В `.vcxproj` `ProjectName` = `Iec101-clent` (опечатка), в `.sln` —
-  `iec101-client`. На сборку не влияет, но стоит привести к одному виду.
