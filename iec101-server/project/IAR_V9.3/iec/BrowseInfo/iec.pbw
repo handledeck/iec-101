@@ -29236,7 +29236,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@1209@macro@__CMSIS_ICCARM_H__",
+    "ID": "c:cmsis_iccarm.h@1238@macro@__CMSIS_ICCARM_H__",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CMSIS_ICCARM_H__",
@@ -29250,7 +29250,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@1341@macro@__IAR_FT",
+    "ID": "c:cmsis_iccarm.h@1378@macro@__IAR_FT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__IAR_FT",
@@ -29264,7 +29264,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@1423@macro@__ICCARM_V8",
+    "ID": "c:cmsis_iccarm.h@1463@macro@__ICCARM_V8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__ICCARM_V8",
@@ -29278,7 +29278,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@1523@macro@__ALIGNED",
+    "ID": "c:cmsis_iccarm.h@1570@macro@__ALIGNED",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__ALIGNED",
@@ -29292,7 +29292,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@2390@macro@__ARM_ARCH_7EM__",
+    "ID": "c:cmsis_iccarm.h@2462@macro@__ARM_ARCH_7EM__",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__ARM_ARCH_7EM__",
@@ -29306,7 +29306,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@3574@macro@__IAR_M0_FAMILY",
+    "ID": "c:cmsis_iccarm.h@3681@macro@__IAR_M0_FAMILY",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__IAR_M0_FAMILY",
@@ -29320,7 +29320,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@3626@macro@__ASM",
+    "ID": "c:cmsis_iccarm.h@3738@macro@__ASM",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__ASM",
@@ -29334,7 +29334,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@3685@macro@__COMPILER_BARRIER",
+    "ID": "c:cmsis_iccarm.h@3801@macro@__COMPILER_BARRIER",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__COMPILER_BARRIER",
@@ -29348,7 +29348,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@3771@macro@__INLINE",
+    "ID": "c:cmsis_iccarm.h@3891@macro@__INLINE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__INLINE",
@@ -29362,7 +29362,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@3847@macro@__NO_RETURN",
+    "ID": "c:cmsis_iccarm.h@3972@macro@__NO_RETURN",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__NO_RETURN",
@@ -29376,7 +29376,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@4026@macro@__PACKED",
+    "ID": "c:cmsis_iccarm.h@4159@macro@__PACKED",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__PACKED",
@@ -29390,7 +29390,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@4222@macro@__PACKED_STRUCT",
+    "ID": "c:cmsis_iccarm.h@4364@macro@__PACKED_STRUCT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__PACKED_STRUCT",
@@ -29404,7 +29404,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@4445@macro@__PACKED_UNION",
+    "ID": "c:cmsis_iccarm.h@4596@macro@__PACKED_UNION",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__PACKED_UNION",
@@ -29418,7 +29418,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@4660@macro@__RESTRICT",
+    "ID": "c:cmsis_iccarm.h@4820@macro@__RESTRICT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__RESTRICT",
@@ -29432,7 +29432,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@4837@macro@__STATIC_INLINE",
+    "ID": "c:cmsis_iccarm.h@5005@macro@__STATIC_INLINE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__STATIC_INLINE",
@@ -29446,7 +29446,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@4915@macro@__FORCEINLINE",
+    "ID": "c:cmsis_iccarm.h@5087@macro@__FORCEINLINE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__FORCEINLINE",
@@ -29460,7 +29460,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@5011@macro@__STATIC_FORCEINLINE",
+    "ID": "c:cmsis_iccarm.h@5187@macro@__STATIC_FORCEINLINE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__STATIC_FORCEINLINE",
@@ -29488,7 +29488,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@5278@macro@__UNALIGNED_UINT16_READ",
+    "ID": "c:cmsis_iccarm.h@5465@macro@__UNALIGNED_UINT16_READ",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UNALIGNED_UINT16_READ",
@@ -29516,7 +29516,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@5558@macro@__UNALIGNED_UINT16_WRITE",
+    "ID": "c:cmsis_iccarm.h@5757@macro@__UNALIGNED_UINT16_WRITE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UNALIGNED_UINT16_WRITE",
@@ -29544,7 +29544,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@5835@macro@__UNALIGNED_UINT32_READ",
+    "ID": "c:cmsis_iccarm.h@6045@macro@__UNALIGNED_UINT32_READ",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UNALIGNED_UINT32_READ",
@@ -29572,7 +29572,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@6114@macro@__UNALIGNED_UINT32_WRITE",
+    "ID": "c:cmsis_iccarm.h@6335@macro@__UNALIGNED_UINT32_WRITE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UNALIGNED_UINT32_WRITE",
@@ -29616,7 +29616,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@6355@macro@__UNALIGNED_UINT32",
+    "ID": "c:cmsis_iccarm.h@6584@macro@__UNALIGNED_UINT32",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UNALIGNED_UINT32",
@@ -29630,7 +29630,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@6467@macro@__USED",
+    "ID": "c:cmsis_iccarm.h@6701@macro@__USED",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USED",
@@ -29644,7 +29644,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@6692@macro@__WEAK",
+    "ID": "c:cmsis_iccarm.h@6935@macro@__WEAK",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__WEAK",
@@ -29658,7 +29658,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@6815@macro@__PROGRAM_START",
+    "ID": "c:cmsis_iccarm.h@7065@macro@__PROGRAM_START",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__PROGRAM_START",
@@ -29672,7 +29672,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@6898@macro@__INITIAL_SP",
+    "ID": "c:cmsis_iccarm.h@7152@macro@__INITIAL_SP",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__INITIAL_SP",
@@ -29686,7 +29686,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@6976@macro@__STACK_LIMIT",
+    "ID": "c:cmsis_iccarm.h@7234@macro@__STACK_LIMIT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__STACK_LIMIT",
@@ -29700,7 +29700,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@7054@macro@__VECTOR_TABLE",
+    "ID": "c:cmsis_iccarm.h@7316@macro@__VECTOR_TABLE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__VECTOR_TABLE",
@@ -29714,7 +29714,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@7144@macro@__VECTOR_TABLE_ATTRIBUTE",
+    "ID": "c:cmsis_iccarm.h@7410@macro@__VECTOR_TABLE_ATTRIBUTE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__VECTOR_TABLE_ATTRIBUTE",
@@ -29728,7 +29728,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8046@macro@__disable_fault_irq",
+    "ID": "c:cmsis_iccarm.h@8357@macro@__disable_fault_irq",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__disable_fault_irq",
@@ -29742,7 +29742,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8102@macro@__disable_irq",
+    "ID": "c:cmsis_iccarm.h@8414@macro@__disable_irq",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__disable_irq",
@@ -29756,7 +29756,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8164@macro@__enable_fault_irq",
+    "ID": "c:cmsis_iccarm.h@8477@macro@__enable_fault_irq",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__enable_fault_irq",
@@ -29770,7 +29770,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8219@macro@__enable_irq",
+    "ID": "c:cmsis_iccarm.h@8533@macro@__enable_irq",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__enable_irq",
@@ -29784,7 +29784,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8280@macro@__arm_rsr",
+    "ID": "c:cmsis_iccarm.h@8595@macro@__arm_rsr",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__arm_rsr",
@@ -29798,7 +29798,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8328@macro@__arm_wsr",
+    "ID": "c:cmsis_iccarm.h@8644@macro@__arm_wsr",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__arm_wsr",
@@ -29812,7 +29812,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8378@macro@__get_APSR",
+    "ID": "c:cmsis_iccarm.h@8697@macro@__get_APSR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_APSR",
@@ -29826,7 +29826,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8436@macro@__get_BASEPRI",
+    "ID": "c:cmsis_iccarm.h@8756@macro@__get_BASEPRI",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_BASEPRI",
@@ -29840,7 +29840,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8497@macro@__get_CONTROL",
+    "ID": "c:cmsis_iccarm.h@8818@macro@__get_CONTROL",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_CONTROL",
@@ -29854,7 +29854,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8558@macro@__get_FAULTMASK",
+    "ID": "c:cmsis_iccarm.h@8880@macro@__get_FAULTMASK",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_FAULTMASK",
@@ -29868,7 +29868,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8751@macro@__get_FPSCR",
+    "ID": "c:cmsis_iccarm.h@9077@macro@__get_FPSCR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_FPSCR",
@@ -29882,7 +29882,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8810@macro@__set_FPSCR",
+    "ID": "c:cmsis_iccarm.h@9137@macro@__set_FPSCR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_FPSCR",
@@ -29896,7 +29896,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@8990@macro@__get_IPSR",
+    "ID": "c:cmsis_iccarm.h@9323@macro@__get_IPSR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_IPSR",
@@ -29910,7 +29910,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@9048@macro@__get_MSP",
+    "ID": "c:cmsis_iccarm.h@9382@macro@__get_MSP",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_MSP",
@@ -29924,7 +29924,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@9317@macro@__get_MSPLIM",
+    "ID": "c:cmsis_iccarm.h@9655@macro@__get_MSPLIM",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_MSPLIM",
@@ -29938,7 +29938,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@9435@macro@__get_PRIMASK",
+    "ID": "c:cmsis_iccarm.h@9777@macro@__get_PRIMASK",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_PRIMASK",
@@ -29952,7 +29952,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@9496@macro@__get_PSP",
+    "ID": "c:cmsis_iccarm.h@9839@macro@__get_PSP",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_PSP",
@@ -29966,7 +29966,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@9766@macro@__get_PSPLIM",
+    "ID": "c:cmsis_iccarm.h@10114@macro@__get_PSPLIM",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_PSPLIM",
@@ -29980,7 +29980,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@9885@macro@__get_xPSR",
+    "ID": "c:cmsis_iccarm.h@10238@macro@__get_xPSR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__get_xPSR",
@@ -29994,7 +29994,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@9944@macro@__set_BASEPRI",
+    "ID": "c:cmsis_iccarm.h@10299@macro@__set_BASEPRI",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_BASEPRI",
@@ -30008,7 +30008,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@10014@macro@__set_BASEPRI_MAX",
+    "ID": "c:cmsis_iccarm.h@10370@macro@__set_BASEPRI_MAX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_BASEPRI_MAX",
@@ -30036,7 +30036,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@10208@macro@__set_FAULTMASK",
+    "ID": "c:cmsis_iccarm.h@10572@macro@__set_FAULTMASK",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_FAULTMASK",
@@ -30050,7 +30050,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@10280@macro@__set_MSP",
+    "ID": "c:cmsis_iccarm.h@10645@macro@__set_MSP",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_MSP",
@@ -30064,7 +30064,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@10559@macro@__set_MSPLIM",
+    "ID": "c:cmsis_iccarm.h@10929@macro@__set_MSPLIM",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_MSPLIM",
@@ -30078,7 +30078,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@10697@macro@__set_PRIMASK",
+    "ID": "c:cmsis_iccarm.h@11071@macro@__set_PRIMASK",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_PRIMASK",
@@ -30092,7 +30092,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@10767@macro@__set_PSP",
+    "ID": "c:cmsis_iccarm.h@11142@macro@__set_PSP",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_PSP",
@@ -30106,7 +30106,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11045@macro@__set_PSPLIM",
+    "ID": "c:cmsis_iccarm.h@11424@macro@__set_PSPLIM",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__set_PSPLIM",
@@ -30120,7 +30120,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11184@macro@__TZ_get_CONTROL_NS",
+    "ID": "c:cmsis_iccarm.h@11568@macro@__TZ_get_CONTROL_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_CONTROL_NS",
@@ -30148,7 +30148,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11377@macro@__TZ_get_PSP_NS",
+    "ID": "c:cmsis_iccarm.h@11769@macro@__TZ_get_PSP_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_PSP_NS",
@@ -30162,7 +30162,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11437@macro@__TZ_set_PSP_NS",
+    "ID": "c:cmsis_iccarm.h@11830@macro@__TZ_set_PSP_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_PSP_NS",
@@ -30176,7 +30176,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11506@macro@__TZ_get_MSP_NS",
+    "ID": "c:cmsis_iccarm.h@11900@macro@__TZ_get_MSP_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_MSP_NS",
@@ -30190,7 +30190,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11566@macro@__TZ_set_MSP_NS",
+    "ID": "c:cmsis_iccarm.h@11961@macro@__TZ_set_MSP_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_MSP_NS",
@@ -30204,7 +30204,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11635@macro@__TZ_get_SP_NS",
+    "ID": "c:cmsis_iccarm.h@12031@macro@__TZ_get_SP_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_SP_NS",
@@ -30218,7 +30218,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11694@macro@__TZ_set_SP_NS",
+    "ID": "c:cmsis_iccarm.h@12091@macro@__TZ_set_SP_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_SP_NS",
@@ -30232,7 +30232,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11762@macro@__TZ_get_PRIMASK_NS",
+    "ID": "c:cmsis_iccarm.h@12160@macro@__TZ_get_PRIMASK_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_PRIMASK_NS",
@@ -30246,7 +30246,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11826@macro@__TZ_set_PRIMASK_NS",
+    "ID": "c:cmsis_iccarm.h@12225@macro@__TZ_set_PRIMASK_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_PRIMASK_NS",
@@ -30260,7 +30260,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11899@macro@__TZ_get_BASEPRI_NS",
+    "ID": "c:cmsis_iccarm.h@12299@macro@__TZ_get_BASEPRI_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_BASEPRI_NS",
@@ -30274,7 +30274,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@11963@macro@__TZ_set_BASEPRI_NS",
+    "ID": "c:cmsis_iccarm.h@12364@macro@__TZ_set_BASEPRI_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_BASEPRI_NS",
@@ -30288,7 +30288,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12036@macro@__TZ_get_FAULTMASK_NS",
+    "ID": "c:cmsis_iccarm.h@12438@macro@__TZ_get_FAULTMASK_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_FAULTMASK_NS",
@@ -30302,7 +30302,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12102@macro@__TZ_set_FAULTMASK_NS",
+    "ID": "c:cmsis_iccarm.h@12505@macro@__TZ_set_FAULTMASK_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_FAULTMASK_NS",
@@ -30316,7 +30316,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12390@macro@__TZ_get_PSPLIM_NS",
+    "ID": "c:cmsis_iccarm.h@12798@macro@__TZ_get_PSPLIM_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_PSPLIM_NS",
@@ -30330,7 +30330,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12433@macro@__TZ_set_PSPLIM_NS",
+    "ID": "c:cmsis_iccarm.h@12842@macro@__TZ_set_PSPLIM_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_PSPLIM_NS",
@@ -30344,7 +30344,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12638@macro@__TZ_get_MSPLIM_NS",
+    "ID": "c:cmsis_iccarm.h@13053@macro@__TZ_get_MSPLIM_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_get_MSPLIM_NS",
@@ -30358,7 +30358,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12701@macro@__TZ_set_MSPLIM_NS",
+    "ID": "c:cmsis_iccarm.h@13117@macro@__TZ_set_MSPLIM_NS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__TZ_set_MSPLIM_NS",
@@ -30372,7 +30372,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12774@macro@__NOP",
+    "ID": "c:cmsis_iccarm.h@13192@macro@__NOP",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__NOP",
@@ -30386,7 +30386,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12822@macro@__CLZ",
+    "ID": "c:cmsis_iccarm.h@13242@macro@__CLZ",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CLZ",
@@ -30400,7 +30400,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12860@macro@__CLREX",
+    "ID": "c:cmsis_iccarm.h@13281@macro@__CLREX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CLREX",
@@ -30414,7 +30414,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12901@macro@__DMB",
+    "ID": "c:cmsis_iccarm.h@13324@macro@__DMB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__DMB",
@@ -30428,7 +30428,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12939@macro@__DSB",
+    "ID": "c:cmsis_iccarm.h@13363@macro@__DSB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__DSB",
@@ -30442,7 +30442,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@12977@macro@__ISB",
+    "ID": "c:cmsis_iccarm.h@13402@macro@__ISB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__ISB",
@@ -30456,7 +30456,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13016@macro@__LDREXB",
+    "ID": "c:cmsis_iccarm.h@13443@macro@__LDREXB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__LDREXB",
@@ -30470,7 +30470,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13057@macro@__LDREXH",
+    "ID": "c:cmsis_iccarm.h@13485@macro@__LDREXH",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__LDREXH",
@@ -30484,7 +30484,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13098@macro@__LDREXW",
+    "ID": "c:cmsis_iccarm.h@13527@macro@__LDREXW",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__LDREXW",
@@ -30498,7 +30498,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13139@macro@__RBIT",
+    "ID": "c:cmsis_iccarm.h@13570@macro@__RBIT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__RBIT",
@@ -30512,7 +30512,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13178@macro@__REV",
+    "ID": "c:cmsis_iccarm.h@13610@macro@__REV",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__REV",
@@ -30526,7 +30526,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13216@macro@__REV16",
+    "ID": "c:cmsis_iccarm.h@13649@macro@__REV16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__REV16",
@@ -30554,7 +30554,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13353@macro@__ROR",
+    "ID": "c:cmsis_iccarm.h@13793@macro@__ROR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__ROR",
@@ -30568,7 +30568,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13391@macro@__RRX",
+    "ID": "c:cmsis_iccarm.h@13832@macro@__RRX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__RRX",
@@ -30582,7 +30582,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13430@macro@__SEV",
+    "ID": "c:cmsis_iccarm.h@13873@macro@__SEV",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SEV",
@@ -30596,7 +30596,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13494@macro@__SSAT",
+    "ID": "c:cmsis_iccarm.h@13940@macro@__SSAT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SSAT",
@@ -30610,7 +30610,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13543@macro@__STREXB",
+    "ID": "c:cmsis_iccarm.h@13992@macro@__STREXB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__STREXB",
@@ -30624,7 +30624,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13584@macro@__STREXH",
+    "ID": "c:cmsis_iccarm.h@14034@macro@__STREXH",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__STREXH",
@@ -30638,7 +30638,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13625@macro@__STREXW",
+    "ID": "c:cmsis_iccarm.h@14076@macro@__STREXW",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__STREXW",
@@ -30652,7 +30652,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13691@macro@__USAT",
+    "ID": "c:cmsis_iccarm.h@14145@macro@__USAT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USAT",
@@ -30666,7 +30666,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13740@macro@__WFE",
+    "ID": "c:cmsis_iccarm.h@14197@macro@__WFE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__WFE",
@@ -30680,7 +30680,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13778@macro@__WFI",
+    "ID": "c:cmsis_iccarm.h@14236@macro@__WFI",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__WFI",
@@ -30694,7 +30694,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13839@macro@__SADD8",
+    "ID": "c:cmsis_iccarm.h@14300@macro@__SADD8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SADD8",
@@ -30708,7 +30708,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13881@macro@__QADD8",
+    "ID": "c:cmsis_iccarm.h@14343@macro@__QADD8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QADD8",
@@ -30722,7 +30722,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13923@macro@__SHADD8",
+    "ID": "c:cmsis_iccarm.h@14386@macro@__SHADD8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SHADD8",
@@ -30736,7 +30736,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@13966@macro@__UADD8",
+    "ID": "c:cmsis_iccarm.h@14430@macro@__UADD8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UADD8",
@@ -30750,7 +30750,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14008@macro@__UQADD8",
+    "ID": "c:cmsis_iccarm.h@14473@macro@__UQADD8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UQADD8",
@@ -30764,7 +30764,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14051@macro@__UHADD8",
+    "ID": "c:cmsis_iccarm.h@14517@macro@__UHADD8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UHADD8",
@@ -30778,7 +30778,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14094@macro@__SSUB8",
+    "ID": "c:cmsis_iccarm.h@14561@macro@__SSUB8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SSUB8",
@@ -30792,7 +30792,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14136@macro@__QSUB8",
+    "ID": "c:cmsis_iccarm.h@14604@macro@__QSUB8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QSUB8",
@@ -30806,7 +30806,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14178@macro@__SHSUB8",
+    "ID": "c:cmsis_iccarm.h@14647@macro@__SHSUB8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SHSUB8",
@@ -30820,7 +30820,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14221@macro@__USUB8",
+    "ID": "c:cmsis_iccarm.h@14691@macro@__USUB8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USUB8",
@@ -30834,7 +30834,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14263@macro@__UQSUB8",
+    "ID": "c:cmsis_iccarm.h@14734@macro@__UQSUB8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UQSUB8",
@@ -30848,7 +30848,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14306@macro@__UHSUB8",
+    "ID": "c:cmsis_iccarm.h@14778@macro@__UHSUB8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UHSUB8",
@@ -30862,7 +30862,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14349@macro@__SADD16",
+    "ID": "c:cmsis_iccarm.h@14822@macro@__SADD16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SADD16",
@@ -30876,7 +30876,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14392@macro@__QADD16",
+    "ID": "c:cmsis_iccarm.h@14866@macro@__QADD16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QADD16",
@@ -30890,7 +30890,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14435@macro@__SHADD16",
+    "ID": "c:cmsis_iccarm.h@14910@macro@__SHADD16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SHADD16",
@@ -30904,7 +30904,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14479@macro@__UADD16",
+    "ID": "c:cmsis_iccarm.h@14955@macro@__UADD16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UADD16",
@@ -30918,7 +30918,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14522@macro@__UQADD16",
+    "ID": "c:cmsis_iccarm.h@14999@macro@__UQADD16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UQADD16",
@@ -30932,7 +30932,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14566@macro@__UHADD16",
+    "ID": "c:cmsis_iccarm.h@15044@macro@__UHADD16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UHADD16",
@@ -30946,7 +30946,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14610@macro@__SSUB16",
+    "ID": "c:cmsis_iccarm.h@15089@macro@__SSUB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SSUB16",
@@ -30960,7 +30960,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14653@macro@__QSUB16",
+    "ID": "c:cmsis_iccarm.h@15133@macro@__QSUB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QSUB16",
@@ -30974,7 +30974,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14696@macro@__SHSUB16",
+    "ID": "c:cmsis_iccarm.h@15177@macro@__SHSUB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SHSUB16",
@@ -30988,7 +30988,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14740@macro@__USUB16",
+    "ID": "c:cmsis_iccarm.h@15222@macro@__USUB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USUB16",
@@ -31002,7 +31002,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14783@macro@__UQSUB16",
+    "ID": "c:cmsis_iccarm.h@15266@macro@__UQSUB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UQSUB16",
@@ -31016,7 +31016,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14827@macro@__UHSUB16",
+    "ID": "c:cmsis_iccarm.h@15311@macro@__UHSUB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UHSUB16",
@@ -31030,7 +31030,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14871@macro@__SASX",
+    "ID": "c:cmsis_iccarm.h@15356@macro@__SASX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SASX",
@@ -31044,7 +31044,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14912@macro@__QASX",
+    "ID": "c:cmsis_iccarm.h@15398@macro@__QASX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QASX",
@@ -31058,7 +31058,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14953@macro@__SHASX",
+    "ID": "c:cmsis_iccarm.h@15440@macro@__SHASX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SHASX",
@@ -31072,7 +31072,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@14995@macro@__UASX",
+    "ID": "c:cmsis_iccarm.h@15483@macro@__UASX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UASX",
@@ -31086,7 +31086,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15036@macro@__UQASX",
+    "ID": "c:cmsis_iccarm.h@15525@macro@__UQASX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UQASX",
@@ -31100,7 +31100,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15078@macro@__UHASX",
+    "ID": "c:cmsis_iccarm.h@15568@macro@__UHASX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UHASX",
@@ -31114,7 +31114,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15120@macro@__SSAX",
+    "ID": "c:cmsis_iccarm.h@15611@macro@__SSAX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SSAX",
@@ -31128,7 +31128,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15161@macro@__QSAX",
+    "ID": "c:cmsis_iccarm.h@15653@macro@__QSAX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QSAX",
@@ -31142,7 +31142,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15202@macro@__SHSAX",
+    "ID": "c:cmsis_iccarm.h@15695@macro@__SHSAX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SHSAX",
@@ -31156,7 +31156,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15244@macro@__USAX",
+    "ID": "c:cmsis_iccarm.h@15738@macro@__USAX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USAX",
@@ -31170,7 +31170,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15285@macro@__UQSAX",
+    "ID": "c:cmsis_iccarm.h@15780@macro@__UQSAX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UQSAX",
@@ -31184,7 +31184,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15327@macro@__UHSAX",
+    "ID": "c:cmsis_iccarm.h@15823@macro@__UHSAX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UHSAX",
@@ -31198,7 +31198,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15369@macro@__USAD8",
+    "ID": "c:cmsis_iccarm.h@15866@macro@__USAD8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USAD8",
@@ -31212,7 +31212,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15411@macro@__USADA8",
+    "ID": "c:cmsis_iccarm.h@15909@macro@__USADA8",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USADA8",
@@ -31226,7 +31226,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15454@macro@__SSAT16",
+    "ID": "c:cmsis_iccarm.h@15953@macro@__SSAT16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SSAT16",
@@ -31240,7 +31240,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15497@macro@__USAT16",
+    "ID": "c:cmsis_iccarm.h@15997@macro@__USAT16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__USAT16",
@@ -31254,7 +31254,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15540@macro@__UXTB16",
+    "ID": "c:cmsis_iccarm.h@16041@macro@__UXTB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UXTB16",
@@ -31268,7 +31268,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15583@macro@__UXTAB16",
+    "ID": "c:cmsis_iccarm.h@16085@macro@__UXTAB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__UXTAB16",
@@ -31282,7 +31282,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15627@macro@__SXTB16",
+    "ID": "c:cmsis_iccarm.h@16130@macro@__SXTB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SXTB16",
@@ -31296,7 +31296,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15670@macro@__SXTAB16",
+    "ID": "c:cmsis_iccarm.h@16174@macro@__SXTAB16",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SXTAB16",
@@ -31310,7 +31310,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15714@macro@__SMUAD",
+    "ID": "c:cmsis_iccarm.h@16219@macro@__SMUAD",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMUAD",
@@ -31324,7 +31324,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15756@macro@__SMUADX",
+    "ID": "c:cmsis_iccarm.h@16262@macro@__SMUADX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMUADX",
@@ -31338,7 +31338,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15799@macro@__SMMLA",
+    "ID": "c:cmsis_iccarm.h@16306@macro@__SMMLA",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMMLA",
@@ -31352,7 +31352,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15841@macro@__SMLAD",
+    "ID": "c:cmsis_iccarm.h@16349@macro@__SMLAD",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLAD",
@@ -31366,7 +31366,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15883@macro@__SMLADX",
+    "ID": "c:cmsis_iccarm.h@16392@macro@__SMLADX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLADX",
@@ -31380,7 +31380,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15926@macro@__SMLALD",
+    "ID": "c:cmsis_iccarm.h@16436@macro@__SMLALD",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLALD",
@@ -31394,7 +31394,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@15969@macro@__SMLALDX",
+    "ID": "c:cmsis_iccarm.h@16480@macro@__SMLALDX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLALDX",
@@ -31408,7 +31408,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16013@macro@__SMUSD",
+    "ID": "c:cmsis_iccarm.h@16525@macro@__SMUSD",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMUSD",
@@ -31422,7 +31422,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16055@macro@__SMUSDX",
+    "ID": "c:cmsis_iccarm.h@16568@macro@__SMUSDX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMUSDX",
@@ -31436,7 +31436,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16098@macro@__SMLSD",
+    "ID": "c:cmsis_iccarm.h@16612@macro@__SMLSD",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLSD",
@@ -31450,7 +31450,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16140@macro@__SMLSDX",
+    "ID": "c:cmsis_iccarm.h@16655@macro@__SMLSDX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLSDX",
@@ -31464,7 +31464,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16183@macro@__SMLSLD",
+    "ID": "c:cmsis_iccarm.h@16699@macro@__SMLSLD",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLSLD",
@@ -31478,7 +31478,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16226@macro@__SMLSLDX",
+    "ID": "c:cmsis_iccarm.h@16743@macro@__SMLSLDX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SMLSLDX",
@@ -31492,7 +31492,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16270@macro@__SEL",
+    "ID": "c:cmsis_iccarm.h@16788@macro@__SEL",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SEL",
@@ -31506,7 +31506,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16310@macro@__QADD",
+    "ID": "c:cmsis_iccarm.h@16829@macro@__QADD",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QADD",
@@ -31520,7 +31520,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16351@macro@__QSUB",
+    "ID": "c:cmsis_iccarm.h@16871@macro@__QSUB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__QSUB",
@@ -31534,7 +31534,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16392@macro@__PKHBT",
+    "ID": "c:cmsis_iccarm.h@16913@macro@__PKHBT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__PKHBT",
@@ -31548,7 +31548,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@16434@macro@__PKHTB",
+    "ID": "c:cmsis_iccarm.h@16956@macro@__PKHTB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__PKHTB",
@@ -31562,7 +31562,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@24583@macro@__BKPT",
+    "ID": "c:cmsis_iccarm.h@25410@macro@__BKPT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__BKPT",
@@ -31590,7 +31590,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@25483@F@__LDRBT@res",
+    "ID": "c:cmsis_iccarm.h@26353@F@__LDRBT@res",
     "What": "Variable",
     "defdec": "Def",
     "display": "res",
@@ -31618,7 +31618,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@25666@F@__LDRHT@res",
+    "ID": "c:cmsis_iccarm.h@26543@F@__LDRHT@res",
     "What": "Variable",
     "defdec": "Def",
     "display": "res",
@@ -31646,7 +31646,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@25849@F@__LDRT@res",
+    "ID": "c:cmsis_iccarm.h@26733@F@__LDRT@res",
     "What": "Variable",
     "defdec": "Def",
     "display": "res",
@@ -31702,7 +31702,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@28905@macro@__SXTB16_RORn",
+    "ID": "c:cmsis_iccarm.h@29902@macro@__SXTB16_RORn",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SXTB16_RORn",
@@ -31716,7 +31716,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_iccarm.h@28968@macro@__SXTAB16_RORn",
+    "ID": "c:cmsis_iccarm.h@29967@macro@__SXTAB16_RORn",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__SXTAB16_RORn",
@@ -61236,7 +61236,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1188@macro@ARM_MPU_ARMV7_H",
+    "ID": "c:mpu_armv7.h@1219@macro@ARM_MPU_ARMV7_H",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_ARMV7_H",
@@ -61250,7 +61250,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1213@macro@ARM_MPU_REGION_SIZE_32B",
+    "ID": "c:mpu_armv7.h@1246@macro@ARM_MPU_REGION_SIZE_32B",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_32B",
@@ -61264,7 +61264,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1298@macro@ARM_MPU_REGION_SIZE_64B",
+    "ID": "c:mpu_armv7.h@1332@macro@ARM_MPU_REGION_SIZE_64B",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_64B",
@@ -61278,7 +61278,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1383@macro@ARM_MPU_REGION_SIZE_128B",
+    "ID": "c:mpu_armv7.h@1418@macro@ARM_MPU_REGION_SIZE_128B",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_128B",
@@ -61292,7 +61292,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1469@macro@ARM_MPU_REGION_SIZE_256B",
+    "ID": "c:mpu_armv7.h@1505@macro@ARM_MPU_REGION_SIZE_256B",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_256B",
@@ -61306,7 +61306,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1555@macro@ARM_MPU_REGION_SIZE_512B",
+    "ID": "c:mpu_armv7.h@1592@macro@ARM_MPU_REGION_SIZE_512B",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_512B",
@@ -61320,7 +61320,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1641@macro@ARM_MPU_REGION_SIZE_1KB",
+    "ID": "c:mpu_armv7.h@1679@macro@ARM_MPU_REGION_SIZE_1KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_1KB",
@@ -61334,7 +61334,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1725@macro@ARM_MPU_REGION_SIZE_2KB",
+    "ID": "c:mpu_armv7.h@1764@macro@ARM_MPU_REGION_SIZE_2KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_2KB",
@@ -61348,7 +61348,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1810@macro@ARM_MPU_REGION_SIZE_4KB",
+    "ID": "c:mpu_armv7.h@1850@macro@ARM_MPU_REGION_SIZE_4KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_4KB",
@@ -61362,7 +61362,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1895@macro@ARM_MPU_REGION_SIZE_8KB",
+    "ID": "c:mpu_armv7.h@1936@macro@ARM_MPU_REGION_SIZE_8KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_8KB",
@@ -61376,7 +61376,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@1980@macro@ARM_MPU_REGION_SIZE_16KB",
+    "ID": "c:mpu_armv7.h@2022@macro@ARM_MPU_REGION_SIZE_16KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_16KB",
@@ -61390,7 +61390,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2066@macro@ARM_MPU_REGION_SIZE_32KB",
+    "ID": "c:mpu_armv7.h@2109@macro@ARM_MPU_REGION_SIZE_32KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_32KB",
@@ -61404,7 +61404,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2152@macro@ARM_MPU_REGION_SIZE_64KB",
+    "ID": "c:mpu_armv7.h@2196@macro@ARM_MPU_REGION_SIZE_64KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_64KB",
@@ -61418,7 +61418,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2238@macro@ARM_MPU_REGION_SIZE_128KB",
+    "ID": "c:mpu_armv7.h@2283@macro@ARM_MPU_REGION_SIZE_128KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_128KB",
@@ -61432,7 +61432,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2325@macro@ARM_MPU_REGION_SIZE_256KB",
+    "ID": "c:mpu_armv7.h@2371@macro@ARM_MPU_REGION_SIZE_256KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_256KB",
@@ -61446,7 +61446,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2412@macro@ARM_MPU_REGION_SIZE_512KB",
+    "ID": "c:mpu_armv7.h@2459@macro@ARM_MPU_REGION_SIZE_512KB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_512KB",
@@ -61460,7 +61460,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2499@macro@ARM_MPU_REGION_SIZE_1MB",
+    "ID": "c:mpu_armv7.h@2547@macro@ARM_MPU_REGION_SIZE_1MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_1MB",
@@ -61474,7 +61474,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2583@macro@ARM_MPU_REGION_SIZE_2MB",
+    "ID": "c:mpu_armv7.h@2632@macro@ARM_MPU_REGION_SIZE_2MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_2MB",
@@ -61488,7 +61488,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2668@macro@ARM_MPU_REGION_SIZE_4MB",
+    "ID": "c:mpu_armv7.h@2718@macro@ARM_MPU_REGION_SIZE_4MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_4MB",
@@ -61502,7 +61502,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2753@macro@ARM_MPU_REGION_SIZE_8MB",
+    "ID": "c:mpu_armv7.h@2804@macro@ARM_MPU_REGION_SIZE_8MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_8MB",
@@ -61516,7 +61516,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2838@macro@ARM_MPU_REGION_SIZE_16MB",
+    "ID": "c:mpu_armv7.h@2890@macro@ARM_MPU_REGION_SIZE_16MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_16MB",
@@ -61530,7 +61530,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@2924@macro@ARM_MPU_REGION_SIZE_32MB",
+    "ID": "c:mpu_armv7.h@2977@macro@ARM_MPU_REGION_SIZE_32MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_32MB",
@@ -61544,7 +61544,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3010@macro@ARM_MPU_REGION_SIZE_64MB",
+    "ID": "c:mpu_armv7.h@3064@macro@ARM_MPU_REGION_SIZE_64MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_64MB",
@@ -61558,7 +61558,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3096@macro@ARM_MPU_REGION_SIZE_128MB",
+    "ID": "c:mpu_armv7.h@3151@macro@ARM_MPU_REGION_SIZE_128MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_128MB",
@@ -61572,7 +61572,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3183@macro@ARM_MPU_REGION_SIZE_256MB",
+    "ID": "c:mpu_armv7.h@3239@macro@ARM_MPU_REGION_SIZE_256MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_256MB",
@@ -61586,7 +61586,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3270@macro@ARM_MPU_REGION_SIZE_512MB",
+    "ID": "c:mpu_armv7.h@3327@macro@ARM_MPU_REGION_SIZE_512MB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_512MB",
@@ -61600,7 +61600,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3357@macro@ARM_MPU_REGION_SIZE_1GB",
+    "ID": "c:mpu_armv7.h@3415@macro@ARM_MPU_REGION_SIZE_1GB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_1GB",
@@ -61614,7 +61614,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3441@macro@ARM_MPU_REGION_SIZE_2GB",
+    "ID": "c:mpu_armv7.h@3500@macro@ARM_MPU_REGION_SIZE_2GB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_2GB",
@@ -61628,7 +61628,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3526@macro@ARM_MPU_REGION_SIZE_4GB",
+    "ID": "c:mpu_armv7.h@3586@macro@ARM_MPU_REGION_SIZE_4GB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_REGION_SIZE_4GB",
@@ -61642,7 +61642,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3612@macro@ARM_MPU_AP_NONE",
+    "ID": "c:mpu_armv7.h@3674@macro@ARM_MPU_AP_NONE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_AP_NONE",
@@ -61656,7 +61656,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3677@macro@ARM_MPU_AP_PRIV",
+    "ID": "c:mpu_armv7.h@3740@macro@ARM_MPU_AP_PRIV",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_AP_PRIV",
@@ -61670,7 +61670,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3755@macro@ARM_MPU_AP_URO",
+    "ID": "c:mpu_armv7.h@3819@macro@ARM_MPU_AP_URO",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_AP_URO",
@@ -61684,7 +61684,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3840@macro@ARM_MPU_AP_FULL",
+    "ID": "c:mpu_armv7.h@3905@macro@ARM_MPU_AP_FULL",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_AP_FULL",
@@ -61698,7 +61698,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3907@macro@ARM_MPU_AP_PRO",
+    "ID": "c:mpu_armv7.h@3973@macro@ARM_MPU_AP_PRO",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_AP_PRO",
@@ -61712,7 +61712,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@3990@macro@ARM_MPU_AP_RO",
+    "ID": "c:mpu_armv7.h@4057@macro@ARM_MPU_AP_RO",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_AP_RO",
@@ -61726,7 +61726,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@4226@macro@ARM_MPU_RBAR",
+    "ID": "c:mpu_armv7.h@4300@macro@ARM_MPU_RBAR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_RBAR",
@@ -61740,7 +61740,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@4867@macro@ARM_MPU_ACCESS_",
+    "ID": "c:mpu_armv7.h@4954@macro@ARM_MPU_ACCESS_",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_ACCESS_",
@@ -61754,7 +61754,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@5752@macro@ARM_MPU_RASR_EX",
+    "ID": "c:mpu_armv7.h@5854@macro@ARM_MPU_RASR_EX",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_RASR_EX",
@@ -61768,7 +61768,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@7276@macro@ARM_MPU_RASR",
+    "ID": "c:mpu_armv7.h@7398@macro@ARM_MPU_RASR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_RASR",
@@ -61782,7 +61782,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@7689@macro@ARM_MPU_ACCESS_ORDERED",
+    "ID": "c:mpu_armv7.h@7821@macro@ARM_MPU_ACCESS_ORDERED",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_ACCESS_ORDERED",
@@ -61796,7 +61796,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@8069@macro@ARM_MPU_ACCESS_DEVICE",
+    "ID": "c:mpu_armv7.h@8212@macro@ARM_MPU_ACCESS_DEVICE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_ACCESS_DEVICE",
@@ -61810,7 +61810,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@8661@macro@ARM_MPU_ACCESS_NORMAL",
+    "ID": "c:mpu_armv7.h@8817@macro@ARM_MPU_ACCESS_NORMAL",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_ACCESS_NORMAL",
@@ -61824,7 +61824,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@8866@macro@ARM_MPU_CACHEP_NOCACHE",
+    "ID": "c:mpu_armv7.h@9027@macro@ARM_MPU_CACHEP_NOCACHE",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_CACHEP_NOCACHE",
@@ -61838,7 +61838,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@8982@macro@ARM_MPU_CACHEP_WB_WRA",
+    "ID": "c:mpu_armv7.h@9148@macro@ARM_MPU_CACHEP_WB_WRA",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_CACHEP_WB_WRA",
@@ -61852,7 +61852,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@9094@macro@ARM_MPU_CACHEP_WT_NWA",
+    "ID": "c:mpu_armv7.h@9265@macro@ARM_MPU_CACHEP_WT_NWA",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_CACHEP_WT_NWA",
@@ -61866,7 +61866,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@9203@macro@ARM_MPU_CACHEP_WB_NWA",
+    "ID": "c:mpu_armv7.h@9379@macro@ARM_MPU_CACHEP_WB_NWA",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "ARM_MPU_CACHEP_WB_NWA",
@@ -62022,7 +62022,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@11081@F@ARM_MPU_OrderedMemcpy@i",
+    "ID": "c:mpu_armv7.h@11333@F@ARM_MPU_OrderedMemcpy@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
@@ -62050,7 +62050,7 @@
     "scope": null
   },
   {
-    "ID": "c:mpu_armv7.h@11401@F@ARM_MPU_Load@rowWordSize",
+    "ID": "c:mpu_armv7.h@11666@F@ARM_MPU_Load@rowWordSize",
     "What": "Variable",
     "defdec": "Def",
     "display": "rowWordSize",
@@ -65620,7 +65620,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_compiler.h@978@macro@__CMSIS_COMPILER_H",
+    "ID": "c:cmsis_compiler.h@1003@macro@__CMSIS_COMPILER_H",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CMSIS_COMPILER_H",
@@ -65886,7 +65886,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_version.h@1200@macro@__CMSIS_VERSION_H",
+    "ID": "c:cmsis_version.h@1231@macro@__CMSIS_VERSION_H",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CMSIS_VERSION_H",
@@ -65900,7 +65900,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_version.h@1260@macro@__CM_CMSIS_VERSION_MAIN",
+    "ID": "c:cmsis_version.h@1294@macro@__CM_CMSIS_VERSION_MAIN",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CM_CMSIS_VERSION_MAIN",
@@ -65914,7 +65914,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_version.h@1379@macro@__CM_CMSIS_VERSION_SUB",
+    "ID": "c:cmsis_version.h@1414@macro@__CM_CMSIS_VERSION_SUB",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CM_CMSIS_VERSION_SUB",
@@ -65928,7 +65928,7 @@
     "scope": null
   },
   {
-    "ID": "c:cmsis_version.h@1497@macro@__CM_CMSIS_VERSION",
+    "ID": "c:cmsis_version.h@1533@macro@__CM_CMSIS_VERSION",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "__CM_CMSIS_VERSION",

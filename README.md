@@ -1,8 +1,23 @@
 # iec-101
-серверная и клиент части мэк 101
-Серверная часть собрана под AT32F437. Но сама часть 101 отдельно. 
-Клиенская часть собрана под Ubutu. Подключил для отладки VSPE Split. Порты 5 и 6 через физ. порт у меня 3.
-все настройки по умолчанию в iec101.h 
+
+Серверная и клиентская части протокола МЭК 60870-5-101.
+
+## Состав
+
+- **Серверная часть** — собрана под AT32F437. Сама реализация протокола 101
+  выделена отдельно от платформенного кода.
+- **Клиентская часть** — собрана под Ubuntu.
+
+## Отладка
+
+Для отладки используется **VSPE Split**: порты **5** и **6** проброшены
+через физический порт **3**.
+
+## Конфигурация
+
+Все настройки по умолчанию заданы в `iec101.h`:
+
+```c
 #ifndef IEC101_H
 #define IEC101_H
 
@@ -10,14 +25,14 @@
 
 /* Конфигурация (под FreyrSCADA) */
 #define IEC101_LINK_ADDR        1
-#define IEC101_LINK_ADDR_SIZE   1      /* ← добавьте эту строку */
-#define IEC101_COT_SIZE         1
-#define IEC101_CA               1
-#define IEC101_CA_SIZE          1
-#define IEC101_IOA_SIZE         1
-#define IEC101_DI_COUNT         16
-#define IEC101_AI_COUNT         8
-#define IEC101_QUEUE_SIZE       64
+#define IEC101_LINK_ADDR_SIZE   1   /* Размер адреса звена */
+#define IEC101_COT_SIZE         1   /* Размер cause of transmission */
+#define IEC101_CA               1   /* Common address */
+#define IEC101_CA_SIZE          1   /* Размер common address */
+#define IEC101_IOA_SIZE         1   /* Размер information object address */
+#define IEC101_DI_COUNT         16  /* Дискретные входы */
+#define IEC101_AI_COUNT         8   /* Аналоговые входы */
+#define IEC101_QUEUE_SIZE       64  /* Размер очереди событий */
 
 void iec101_init(void);
 void iec101_parse_frame(uint8_t *buf, uint16_t len);
@@ -27,7 +42,4 @@ uint64_t iec101_get_time_ms(void);   /* Потокобезопасное чте�
 uint8_t iec101_is_time_synced(void); /* Проверка, была ли хоть одна синхронизация с мастером */
 void iec101_send_dma(uint8_t *buf, uint16_t len);
 
-#endif
-
-16 DI и 8 AI 
- 
+#endif /* IEC101_H */
