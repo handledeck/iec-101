@@ -5,21 +5,6 @@
   * @brief    main program
   **************************************************************************
   * Copyright (c) 2025, Artery Technology, All rights reserved.
-  *
-  * The software Board Support Package (BSP) that is made available to
-  * download from Artery official website is the copyrighted work of Artery.
-  * Artery authorizes customers to use, copy, and distribute the BSP
-  * software and its related documentation for the purpose of design and
-  * development in conjunction with Artery microcontrollers. Use of the
-  * software is governed by this copyright notice and the following disclaimer.
-  *
-  * THIS SOFTWARE IS PROVIDED ON "AS IS" BASIS WITHOUT WARRANTIES,
-  * GUARANTEES OR REPRESENTATIONS OF ANY KIND. ARTERY EXPRESSLY DISCLAIMS,
-  * TO THE FULLEST EXTENT PERMITTED BY LAW, ALL EXPRESS, IMPLIED OR
-  * STATUTORY OR OTHER WARRANTIES, GUARANTEES OR REPRESENTATIONS,
-  * INCLUDING BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY,
-  * FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
-  *
   **************************************************************************
   */
 /* add user code end Header */
@@ -56,12 +41,31 @@
 /* add user code begin private variables */
 static uint8_t rx_buf[RX_BUF_SIZE];
 static uint8_t tx_buf[TX_BUF_SIZE];
-extern volatile uint32_t g_seconds;
+
+/* --- Симулятор (живёт только в main.c) --- */
+static uint32_t sim_rng = 12345;
+static uint32_t sim_rand(void) {
+    sim_rng = sim_rng * 1103515245 + 12345;
+    return (sim_rng >> 16) & 0x7FFF;
+}
+
+/* Приложение ведёт собственное время (epoch ms) */
+static uint64_t sim_time_ms = 0;
+
+/* Состояние симулируемых точек */
+static uint8_t sim_di[IEC101_DI_COUNT];
+static float   sim_ai[IEC101_AI_COUNT];
+static int     sim_inited = 0;
+
 /* add user code end private variables */
 
 /* private function prototypes --------------------------------------------*/
 /* add user code begin function prototypes */
 void iec101_send_dma(uint8_t *buf, uint16_t len);
+static void iec101_send_cb(const uint8_t *buf, uint16_t len);
+static void on_time_sync(uint64_t new_time_ms);
+static void simulate_init(void);
+static void simulate_1s(void);
 /* add user code end function prototypes */
 
 /* private user code ---------------------------------------------------------*/
@@ -106,11 +110,6 @@ int main(void)
 
   /* init dma1 channel2 (TX) */
   wk_dma1_channel2_init();
- // wk_dma_channel_config(DMA1_CHANNEL2,
-   //                     (uint32_t)&USART1->dt,
-     //                   (uint32_t)tx_buf,
-       //                 TX_BUF_SIZE);
-  //dma_channel_enable(DMA1_CHANNEL2, TRUE);
 
   /* init dma1 channel3 (RX) */
   wk_dma1_channel3_init();
@@ -122,23 +121,83 @@ int main(void)
 
   /* add user code begin 2 */
   usart_interrupt_enable(USART1, USART_IDLE_INT, TRUE);
-  iec101_init();
-  
+
+  /* Инициализация модуля МЭК 101: передаём callback отправки и синхронизации */
+  iec101_init(iec101_send_cb, on_time_sync);
+
+  /* Инициализация симулятора */
+  simulate_init();
+
   /* add user code end 2 */
 
-    while(1)
+  while(1)
   {
     /* add user code begin 3 */
-    wk_delay_ms(200); // Было 1000 — теперь обновление каждые 200 мс (5 раз в секунду)
-    g_seconds++;
-    iec101_tick_1s();
+    wk_delay_ms(200);
+
+    /* Приложение само двигает своё время */
+    sim_time_ms += 200;
+
+    /* Симуляция: случайные изменения DI/AI и публикация в модуль */
+    simulate_1s();
     /* add user code end 3 */
   }
-
-
 }
 
 /* add user code begin 4 */
+
+/* Callback отправки: модуль просит отправить кадр — отправляем через DMA */
+static void iec101_send_cb(const uint8_t *buf, uint16_t len)
+{
+  iec101_send_dma((uint8_t *)buf, len);
+}
+
+/* Callback синхронизации времени: мастер прислал C_CS_NA_1.
+ * Приложение решает, что делать с новым временем. */
+static void on_time_sync(uint64_t new_time_ms)
+{
+  /* Обновляем "системные" часы приложения */
+  sim_time_ms = new_time_ms;
+}
+
+/* Инициализация симулятора */
+static void simulate_init(void)
+{
+  for (int i = 0; i < IEC101_DI_COUNT; i++) {
+    sim_di[i] = sim_rand() & 0x01;
+  }
+  for (int i = 0; i < IEC101_AI_COUNT; i++) {
+    sim_ai[i] = 220.0f + (float)i;
+  }
+  sim_inited = 1;
+  sim_time_ms = 0;
+}
+
+/* Симуляция раз в секунду:
+ *   DI — 15% на точку => в среднем ~2.4 события/с
+ *   AI — 20% на точку, шаг ±1.0 => ~1.6 события/с
+ * Каждое изменение публикуется в модуль с текущей меткой времени. */
+static void simulate_1s(void)
+{
+  if (!sim_inited) return;
+
+  for (int i = 0; i < IEC101_DI_COUNT; i++) {
+    if ((sim_rand() % 100) < 15) {
+      sim_di[i] ^= 0x01;
+      iec101_push_di((uint16_t)(i + 1), sim_di[i], sim_time_ms);
+    }
+  }
+
+  for (int i = 0; i < IEC101_AI_COUNT; i++) {
+    if ((sim_rand() % 100) < 20) {
+      float delta = ((int)(sim_rand() % 21) - 10) * 0.1f;
+      sim_ai[i] += delta;
+      iec101_push_ai((uint16_t)(101 + i), sim_ai[i], sim_time_ms);
+    }
+  }
+}
+
+/* Отправка кадра через DMA */
 void iec101_send_dma(uint8_t *buf, uint16_t len)
 {
   if (len == 0) return;
@@ -163,34 +222,33 @@ void iec101_send_dma(uint8_t *buf, uint16_t len)
   dma_channel_enable(DMA1_CHANNEL2, TRUE);
 }
 
-
+/* Обработчик IDLE USART1: приняли кадр — отдаём в парсер */
 void USART1_IRQHandler(void)
 {
-    if (usart_flag_get(USART1, USART_IDLEF_FLAG) != RESET)
+  if (usart_flag_get(USART1, USART_IDLEF_FLAG) != RESET)
+  {
+    /* 1. Сколько байт DMA успел принять */
+    uint16_t remain = (uint16_t)dma_data_number_get(DMA1_CHANNEL3);
+    uint16_t len = RX_BUF_SIZE - remain;
+
+    /* 2. Перезапуск DMA-приёма на тот же буфер */
+    dma_channel_enable(DMA1_CHANNEL3, FALSE);
+    DMA1_CHANNEL3->maddr = (uint32_t)rx_buf;
+    DMA1_CHANNEL3->dtcnt = RX_BUF_SIZE;
+    dma_channel_enable(DMA1_CHANNEL3, TRUE);
+
+    /* 3. Сброс IDLE: чтение STS, затем DT — обязательно! */
+    volatile uint32_t temp;
+    temp = USART1->sts;
+    temp = USART1->dt;
+    (void)temp;
+
+    /* 4. Разбор кадра */
+    if (len > 0)
     {
-        /* 1. Сколько байт DMA успел принять */
-        uint16_t remain = (uint16_t)dma_data_number_get(DMA1_CHANNEL3);
-        uint16_t len = RX_BUF_SIZE - remain;
-
-        /* 2. Перезапуск DMA-приёма на тот же буфер */
-        dma_channel_enable(DMA1_CHANNEL3, FALSE);
-        DMA1_CHANNEL3->maddr = (uint32_t)rx_buf;
-        DMA1_CHANNEL3->dtcnt = RX_BUF_SIZE;
-        dma_channel_enable(DMA1_CHANNEL3, TRUE);
-
-        /* 3. Сброс IDLE: чтение STS, затем DT — обязательно! */
-        volatile uint32_t temp;
-        temp = USART1->sts;
-        temp = USART1->dt;
-        (void)temp;
-
-        /* 4. Разбор кадра (только если есть данные) */
-        if (len > 0)
-        {
-         // static const uint8_t resp[] = {0x10, 0x00, 0x01, 0x00, 0x01, 0x16}; // <--- ДОБАВЬТЕ static!
-        //iec101_send_dma((uint8_t *)resp, sizeof(resp));
-          iec101_parse_frame(rx_buf, len);
-        }
+      iec101_parse_frame(rx_buf, len);
     }
+  }
 }
+
 /* add user code end 4 */

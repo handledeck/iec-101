@@ -209,11 +209,11 @@ void PendSV_Handler(void)
   * @retval none
   */
 extern volatile uint32_t g_seconds;
-
+volatile uint32_t g_ms_ticks = 0;
 
 void SysTick_Handler(void)
 {
-    iec101_tick_1ms();
+    g_ms_ticks++;
 }
 
 /**

@@ -1076,6 +1076,27 @@
         </settings>
     </configuration>
     <group>
+        <name>app</name>
+        <file>
+            <name>$PROJ_DIR$\..\src\at32f435_437_int.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\at32f435_437_wk_config.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\main.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\wk_dma.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\wk_system.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\..\src\wk_usart.c</name>
+        </file>
+    </group>
+    <group>
         <name>cmsis</name>
         <file>
             <name>$PROJ_DIR$\startup_at32f435_437.s</name>
@@ -1112,27 +1133,9 @@
         </file>
     </group>
     <group>
-        <name>user</name>
-        <file>
-            <name>$PROJ_DIR$\..\src\at32f435_437_int.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\at32f435_437_wk_config.c</name>
-        </file>
+        <name>iec101</name>
         <file>
             <name>$PROJ_DIR$\..\src\iec101.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\main.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\wk_dma.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\wk_system.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\..\src\wk_usart.c</name>
         </file>
     </group>
 </project>

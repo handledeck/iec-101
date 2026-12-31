@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <settings>
     <Jet>
-        <OnlineReset>Software</OnlineReset>
         <DisableInterrupts>0</DisableInterrupts>
         <LeaveRunning>0</LeaveRunning>
         <MultiCoreRunAll>0</MultiCoreRunAll>
+        <OnlineReset>Software</OnlineReset>
         <JetConnSerialNo>AT-Link-EZ CMSIS-DAP:7769593300C0636C0A17C502</JetConnSerialNo>
         <JetConnFoundProbes>AT-Link-EZ CMSIS-DAP:7769593300C0636C0A17C502:AT-Link-EZ(WinUSB) CMSIS-DAP:7769593300C0636C0A17C502:</JetConnFoundProbes>
         <PrevWtdReset>Connect during reset</PrevWtdReset>
@@ -14,7 +14,7 @@
         <FirstRun>0</FirstRun>
     </PlDriver>
     <DebugChecksum>
-        <Checksum>252038665</Checksum>
+        <Checksum>3153635372</Checksum>
     </DebugChecksum>
     <Exceptions>
         <StopOnUncaught>_ 0</StopOnUncaught>
